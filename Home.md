@@ -1,1 +1,0 @@
-En la Wiki colgaremos la documentación requerida del proyecto.
