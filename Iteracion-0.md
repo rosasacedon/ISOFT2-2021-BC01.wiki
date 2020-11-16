@@ -10,7 +10,7 @@ La planificacion resultante se encuentra en el anexo del acta de la tercera reun
 Decir que se tardo 3 reuniones debido a que al principio nos costo ver cual era la forma de hacer una planificacion buena, en el anexo estaria la planificacion version 1.0.0.
 
 ***
-Debido a que veiamos que estabamos retrasados, vimos la posibilidad de modificar la planificacion y repartir las horas de cada fase entre todos, con lo que en el anexo del acta de la siguiente reunion, cambiamos la planificacion a la version 1.0.1, que esta en este enlace: https://docs.google.com/document/d/1IzP50gRgm0o9P4-oTUrvZlqfLWvvbR7O/edit 
+Debido a que veiamos que estabamos retrasados, vimos la posibilidad de modificar la planificacion y repartir las horas de cada fase entre todos, con lo que en el anexo del acta de la siguiente reunion, cambiamos la planificacion a la version 1.0.1, que esta en el anexo del acta: https://docs.google.com/document/d/1IzP50gRgm0o9P4-oTUrvZlqfLWvvbR7O/edit 
 
 ***
 Despues de hablar con Ismael, nos dimos cuenta del error que habiamos hecho ya que con la planificacion que estabamos haciendo no habia un orden y no habia secuencialidad, por lo que decidimos rehacer la planificacion a una version que es la que se aprobo en una reunion extraordinaria el 10 de noviembre, que quedo reflejado en un documento a parte que es este: https://docs.google.com/document/d/1eB_MUy1nX-x5WQPah1IsOvclCDVl1hGlibo5zS5tkCw/edit
