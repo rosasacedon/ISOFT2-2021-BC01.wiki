@@ -1,1 +1,0 @@
-Aqui se van a ir subiendo los enlaces a las diferentes actas de los dias que nos hallamos reunido.
