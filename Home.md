@@ -1,10 +1,116 @@
-Aqui esta la documentación relativa al desarrollo de la practica, con el siguiente indice.
+Aqui esta la documentación relativa al desarrollo de la practica, con el siguiente índice.
 * Iteracion 0
+
 * Iteracion 1
+     - Fase requisitos
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:  
+     - Fase análisis
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase diseño
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase implementación
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase pruebas
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
 * Iteracion 2
+- Fase requisitos
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:  
+     - Fase análisis
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase diseño
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase implementación
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase pruebas
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
 * Iteracion 3
+- Fase requisitos
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:  
+     - Fase análisis
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase diseño
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase implementación
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase pruebas
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
 * Iteracion 4
+- Fase requisitos
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:  
+     - Fase análisis
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase diseño
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase implementación
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase pruebas
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
 * Iteracion 5
+- Fase requisitos
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:  
+     - Fase análisis
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase diseño
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase implementación
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
+     - Fase pruebas
+         - Open issue:
+         - Close issue:
+         - Grupo trabajo:
 * Actas
+     - Primera reunión ordinaria (17/10/20): https://docs.google.com/document/d/1MSZ9zGPW4tly0qZNUEaJJK-OtejVlYqFX1knlPn65iI/edit
+     - Segunda reunión ordinaria (24/10/20): https://docs.google.com/document/d/1xlcXOBXE-Bo3GmJvO5wkUiQEQ4UJ_kamw7pa2f_kDfk/edit
+     - Tercera reunión ordinaria: https (01/11/20)://docs.google.com/document/d/1zHrHs9GWVtP4_BCzghsVHvo_IWBvPpyW/edit
+     - Cuarta reunión ordinaria (08/11/20): https://docs.google.com/document/d/1IzP50gRgm0o9P4-oTUrvZlqfLWvvbR7O/edit
+     - Quinta reunión ordinaria (14/10/20): https://docs.google.com/document/d/1jIPYzmBgw6I81dOy8LsPbkiyQ_rztwOZa1U8tmkZPhY/edit
 * Conclusiones
 * Opinion personal
