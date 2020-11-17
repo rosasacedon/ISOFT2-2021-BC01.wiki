@@ -3,6 +3,15 @@ Empleadas:
    **Marta Gallego Adán y**
    **Rosa María Sacedón Ortega.**
 
+En la iteración 1 hemos diseñado los diagramas que se han visto necesarios para poder desarrollar el proyecto.
+
+Los diagramas que se decidieron hacer fueron los siguientes:
+
+    Fase de requisitos: diagrama de requisitos.
+    Fase de análisis: diagrama de casos de uso y diagramas de análisis de la parte estática.
+    Fase de diseño: diagrama de clases.
+
+
 Esta iteración la empezamos a desarrollar el 5 de Noviembre, después de la tercera reunión y tras haber fijado una planificación. 
 Se realizaron los diagramas de requisitos, casos de uso, análisis y diseño en sus correspondientes fechas y se subieron al siguiente archivo de Google Drive: https://drive.google.com/drive/folders/1jaoXweEGtaZASkMAMtolTE1sAuriNibP
 
