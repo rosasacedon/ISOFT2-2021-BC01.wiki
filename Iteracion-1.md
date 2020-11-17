@@ -1,21 +1,22 @@
 
-Las autoras somos Marta Gallego Adan y Rosa Maria Sacedon Ortega.
-Esta iteracion la empezamos a desarrollar el 5 de Noviembre, despues de la tercera reunion y tras haber fijado una planificacion. 
-Se realizaron los diagramas de requisitos, casos de uso, analisis y diseño en sus correspondientes fechas y se subieron al siguiente archivo de Google Drive: https://drive.google.com/drive/folders/1NIuLJekUaA79cEGdRUY3n834ypwL5NAg
+**Las autoras somos Marta Gallego Adan y Rosa Maria Sacedon Ortega.**
 
-#Diagrama de Requisitos
+Esta iteracion la empezamos a desarrollar el 5 de Noviembre, despues de la tercera reunion y tras haber fijado una planificacion. 
+Se realizaron los diagramas de requisitos, casos de uso, analisis y diseño en sus correspondientes fechas y se subieron al siguiente archivo de Google Drive: https://drive.google.com/drive/folders/1jaoXweEGtaZASkMAMtolTE1sAuriNibP
+
+## Diagrama de Requisitos
 
 Se realizo despues de la tercera reunion. Hemos establecido los cuatro requisitos: Cancelacion Mesas ,Gestion estado mesas ,Asignar camarero y Reservar Mesa. Todo queda reflejado en el siguiente enlace https://drive.google.com/drive/folders/1cbFP3RI4OoCUROwyMlfANV_1-GvFM0SN
 
-#Diagrama de CdU y analisis parte estatica 
+## Diagrama de CdU y analisis parte estatica 
 
 Se realizo despues de la cuarta reunion por el cambio de planificacion que tuvimos. Se refleja en el siguiente enlace https://drive.google.com/drive/folders/11vq6q46vrW2acIS9jOd-X3OtM-cRYRvi
 
-#Diagrama de clases 
+## Diagrama de clases 
 
 Se realizo el mismo dia que el diagrama de CdU y analisis. Quedan reflejados los diseños en el siguiente enlace: https://drive.google.com/drive/folders/1uqfwx6-bN2BGMu6MjlCg8MUMRBDKvGC_ 
 
-#Archivo .vpp con todos los diagramas de la iteración 1
+## Archivo .vpp con todos los diagramas de la iteración 1
 
 https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM 
 
