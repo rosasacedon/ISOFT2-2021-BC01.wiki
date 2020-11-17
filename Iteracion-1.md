@@ -1,6 +1,6 @@
 
-**Las autoras:**
-   **Marta Gallego Adan**
+**Empleadas: **
+   **Marta Gallego Adan y**
    **Rosa Maria Sacedon Ortega.**
 
 Esta iteracion la empezamos a desarrollar el 5 de Noviembre, despues de la tercera reunion y tras haber fijado una planificacion. 
