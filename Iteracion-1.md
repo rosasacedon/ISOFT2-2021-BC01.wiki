@@ -9,9 +9,12 @@ Esta iteracion la empezamos a desarrollar el 5 de Noviembre, despues de la terce
 Las autoras somos Marta Gallego Adan y Rosa Maria Sacedon Ortega.
 Se realizaron los diagramas de requisitos, casos de uso, analisis y diseño en sus correspondientes fechas y se subieron al siguiente archivo de Google Drive: https://drive.google.com/drive/folders/1NIuLJekUaA79cEGdRUY3n834ypwL5NAg
 
-* Diagrama de Requisitos(se realizo despues de la tercera reunion): hemos establecido los cuatro requisitos: Cancelacion Mesas ,Gestion estado mesas ,Asignar camarero y Reservar Mesa. Todo queda reflejado en el siguiente enlace https://drive.google.com/drive/folders/1cbFP3RI4OoCUROwyMlfANV_1-GvFM0SN
-* Diagrama de CdU y analisis parte estatica (se realizo despues de la cuarta reunion por el cambio de planificacion que tuvimos): Se refleja en el siguiente enlace https://drive.google.com/drive/folders/11vq6q46vrW2acIS9jOd-X3OtM-cRYRvi
-* Diagrama de clases (se realizo el mismo dia que el diagrama de CdU y analisis): Se reflejan los diseños en el siguiente enlace: https://drive.google.com/drive/folders/1uqfwx6-bN2BGMu6MjlCg8MUMRBDKvGC_ 
+####Diagrama de Requisitos
+Se realizo despues de la tercera reunion. Hemos establecido los cuatro requisitos: Cancelacion Mesas ,Gestion estado mesas ,Asignar camarero y Reservar Mesa. Todo queda reflejado en el siguiente enlace https://drive.google.com/drive/folders/1cbFP3RI4OoCUROwyMlfANV_1-GvFM0SN
+####Diagrama de CdU y analisis parte estatica 
+Se realizo despues de la cuarta reunion por el cambio de planificacion que tuvimos. Se refleja en el siguiente enlace https://drive.google.com/drive/folders/11vq6q46vrW2acIS9jOd-X3OtM-cRYRvi
+####Diagrama de clases 
+Se realizo el mismo dia que el diagrama de CdU y analisis. Quedan reflejados los diseños en el siguiente enlace: https://drive.google.com/drive/folders/1uqfwx6-bN2BGMu6MjlCg8MUMRBDKvGC_ 
 ***
 Tras ver la versión que realizaron Sergio y Victor de nuestro diagrama de requisitos, decidimos hacer un nuevo diagrama eliminando los requisitos Cancelacion Mesas y Reservar Mesa. En su lugar se ha insertado un requisito denominado Asigna la Mesa. 
 Enlace al archivo Drive: https://drive.google.com/drive/folders/1Mz7bEO5xkuXru9rOJsq1SONY0xMKZaIN
