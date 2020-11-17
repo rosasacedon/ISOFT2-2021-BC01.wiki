@@ -1,7 +1,7 @@
 
-**Las autoras:
-> Marta Gallego Adan
-> Rosa Maria Sacedon Ortega.**
+**Las autoras:**
+   **Marta Gallego Adan**
+   **Rosa Maria Sacedon Ortega.**
 
 Esta iteracion la empezamos a desarrollar el 5 de Noviembre, despues de la tercera reunion y tras haber fijado una planificacion. 
 Se realizaron los diagramas de requisitos, casos de uso, analisis y diseño en sus correspondientes fechas y se subieron al siguiente archivo de Google Drive: https://drive.google.com/drive/folders/1jaoXweEGtaZASkMAMtolTE1sAuriNibP
