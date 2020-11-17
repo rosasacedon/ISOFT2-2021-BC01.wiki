@@ -6,7 +6,7 @@ Los diagramas que se decidieron hacer fueron los siguientes:
    * Fase de diseño: diagrama de clases .
 
 Esta iteracion la empezamos a desarrollar el 5 de Noviembre, despues de la tercera reunion y tras haber fijado una planificacion. 
-Las autoras somos Marta Gallego Adan y Rosa Maria Sacedon Ortega
+Las autoras somos Marta Gallego Adan y Rosa Maria Sacedon Ortega.
 Se realizaron los diagramas de requisitos, casos de uso, analisis y diseño en sus correspondientes fechas y se subieron al siguiente archivo de Google Drive: https://drive.google.com/drive/folders/1NIuLJekUaA79cEGdRUY3n834ypwL5NAg
 
 * Diagrama de Requisitos(se realizo despues de la tercera reunion): hemos establecido los cuatro requisitos: Cancelacion Mesas ,Gestion estado mesas ,Asignar camarero y Reservar Mesa. Todo queda reflejado en el siguiente enlace https://drive.google.com/drive/folders/1cbFP3RI4OoCUROwyMlfANV_1-GvFM0SN
