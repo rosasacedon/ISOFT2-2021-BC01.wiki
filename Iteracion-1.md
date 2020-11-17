@@ -40,8 +40,5 @@ https://drive.google.com/drive/folders/1jBZaa7T_TAxk0jfg5jpiacgSO6ij_N_T
 
 ## Archivo .vpp con todos los diagramas definitivos de la iteración
 
-https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM 
-
-***
 Tras la reunión del pasado 10 de Noviembre, se mostraron los diagramas a todos los integrantes del proyecto para que nos dieran su versión final y realizar un único archivo .vpp y desde el que poder generar código desde Visual Paradigm. 
 Enlace a la carpeta Drive:  https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM  
