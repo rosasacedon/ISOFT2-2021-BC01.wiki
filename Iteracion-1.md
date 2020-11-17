@@ -1,9 +1,9 @@
 En la iteracion 1 hemos diseñado los diagramas que se han visto necesarios para poder desarrollar el proyecto.
  
 Los diagramas que se decidieron hacer fueron los siguientes:
-   * Fase de requisitos: diagrama de requisitos .
-   * Fase de analisis: diagrama de casos de uso y diagramas de analisis de la parte estatica.
-   * Fase de diseño: diagrama de clases .
+   Fase de requisitos: diagrama de requisitos.
+   Fase de análisis: diagrama de casos de uso y diagramas de análisis de la parte estática.
+   Fase de diseño: diagrama de clases.
 
 Esta iteracion la empezamos a desarrollar el 5 de Noviembre, despues de la tercera reunion y tras haber fijado una planificacion. 
 Las autoras somos Marta Gallego Adan y Rosa Maria Sacedon Ortega.
@@ -22,5 +22,5 @@ En el diagrama de clases tenemos que decir que Marta y Rosa no disponiamos del m
 https://drive.google.com/drive/folders/1jBZaa7T_TAxk0jfg5jpiacgSO6ij_N_T
 
 ***
-Finalmente, tras la reunion del pasado 10 de Noviembre, se mostraron los diagramas a todos los integrantes del proyecto para que nos dieran su versión final y realizar un único archivo .vpp y desde el que poder generar codigo desde Visual Paradigm. 
+Finalmente, tras la reunión del pasado 10 de Noviembre, se mostraron los diagramas a todos los integrantes del proyecto para que nos dieran su versión final y realizar un único archivo .vpp y desde el que poder generar código desde Visual Paradigm. 
 Enlace a la carpeta Drive:  https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM  
