@@ -6,4 +6,4 @@ Fase de requisitos: diagrama de requisitos.
 Fase de análisis: diagrama de casos de uso y diagramas de análisis de la parte estática.
 Fase de diseño: diagrama de clases.
 
-Esta iteración la realizaron 
+Esta iteración la realizaron el grupo 1 (Sergio Cañadillas Pérez y Víctor Martín Alonso). Se realizó primero esta iteración debido al retraso de la iteración 2.
