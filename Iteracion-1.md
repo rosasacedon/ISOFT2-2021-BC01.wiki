@@ -21,6 +21,6 @@ En el mismo día Sergio y Victor realizaron otra versión de nuestros diagramas 
 En el diagrama de clases tenemos que decir que Marta y Rosa no disponiamos del material necesario de la asignatura ISO I, pero empezamos a desarrollarlo. Pensando que ibamos a tener más hasta la próxima reunión para poder realizar el diagrama, nos encontramos con que Sergio y Victor habian subido una versión del que habiamos publicado y nos parecio adecuado dejar su diagrama porque ya estaba todo completo.
 https://drive.google.com/drive/folders/1jBZaa7T_TAxk0jfg5jpiacgSO6ij_N_T
 
-*
+***
 Finalmente, tras la reunion del pasado 10 de Noviembre, se mostraron los diagramas a todos los integrantes del proyecto para que nos dieran su versión final y realizar un único archivo .vpp y desde el que poder generar codigo desde Visual Paradigm. 
 Enlace a la carpeta Drive:  https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM  
