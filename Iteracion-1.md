@@ -28,7 +28,7 @@ Enlace al archivo Drive: https://drive.google.com/drive/folders/1Mz7bEO5xkuXru9r
 Se elaboro después de la cuarta reunión por el cambio de planificación que tuvimos. Se refleja en el siguiente enlace https://drive.google.com/drive/folders/11vq6q46vrW2acIS9jOd-X3OtM-cRYRvi
 
 ***
-En el mismo día Sergio y Victor realizaron otra versión de nuestros diagramas y tras revisarlos Marta y Rosa decidimos quedarnos con esa nueva versión: https://drive.google.com/drive/folders/1NE_OYYtCZAZRoyfYRa6GddLJf7d8ZTZB 
+En el mismo día Sergio y Victor realizaron otra versión de nuestros diagramas y tras revisarlos, Marta y Rosa, decidimos quedarnos con esa nueva versión: https://drive.google.com/drive/folders/1NE_OYYtCZAZRoyfYRa6GddLJf7d8ZTZB 
 
 ## Diagrama de clases 
 
