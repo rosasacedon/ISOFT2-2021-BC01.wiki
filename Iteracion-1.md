@@ -1,6 +1,6 @@
 En la iteracion 1 hemos diseñado los diagramas que se han visto necesarios para poder desarrollar el proyecto.
  
-# Los diagramas que se decidieron hacer fueron los siguientes:
+Los diagramas que se decidieron hacer fueron los siguientes:
    * Fase de requisitos: diagrama de requisitos .
    * Fase de analisis: diagrama de casos de uso y diagramas de analisis de la parte estatica.
    * Fase de diseño: diagrama de clases .
