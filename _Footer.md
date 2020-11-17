@@ -5,3 +5,5 @@ Los diagramas que se decidieron hacer fueron los siguientes:
 Fase de requisitos: diagrama de requisitos.
 Fase de análisis: diagrama de casos de uso y diagramas de análisis de la parte estática.
 Fase de diseño: diagrama de clases.
+
+Esta iteración la realizaron 
