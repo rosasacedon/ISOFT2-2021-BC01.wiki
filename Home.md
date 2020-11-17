@@ -86,7 +86,7 @@ Aqui esta la documentación relativa al desarrollo de la practica, con el siguie
          - Close issue:
          - Grupo trabajo:
 * Iteracion 5
-- Fase requisitos
+     - Fase requisitos
          - Open issue:
          - Close issue:
          - Grupo trabajo:  
