@@ -38,7 +38,16 @@ Se hizo el mismo día que el diagrama de CdU y análisis. Quedan reflejados los 
 En el diagrama de clases tenemos que decir que Marta y Rosa no disponiamos del material necesario de la asignatura ISO I, pero empezamos a desarrollarlo. Pensando que ibamos a tener más hasta la próxima reunión para poder realizar el diagrama, nos encontramos con que Sergio y Victor habian subido una versión del que habiamos publicado y nos pareció adecuado dejar su diagrama porque ya estaba todo completo.
 https://drive.google.com/drive/folders/1jBZaa7T_TAxk0jfg5jpiacgSO6ij_N_T
 
+***
+Como la parte de generar el código JAVA corresponde al equipo 1 (Sergio y Víctor) han decidido modificar el diagrama de clases porque les generaba inconsistencias en Eclipse. Al cambiarlo, todo ha ido correctamente!
+Enlace: https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM
+
+Cambios realizados: En presentacion se han puesto bien los metodos ya que los paréntesis estaban mal. Al poner de que tipos eran los atributos, no se habia puesto el espacio entre los ":" y, en el tipo, ahora se han añadido esos espacios. Por último, las carpetas que no se generaban y se han tenido que cambiar a package, por lo que ahora si se generan los paquetes.
+
 ## Archivo .vpp con todos los diagramas definitivos de la iteración
 
 Tras la reunión del pasado 10 de Noviembre, se mostraron los diagramas a todos los integrantes del proyecto para que nos dieran su versión final y realizar un único archivo .vpp y desde el que poder generar código desde Visual Paradigm. 
 Enlace a la carpeta Drive:  https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM  
+
+## Código JAVA
+
