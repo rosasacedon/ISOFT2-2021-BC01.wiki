@@ -12,7 +12,7 @@ Los diagramas que se decidieron hacer fueron los siguientes:
     Fase de diseño: diagrama de clases.
 
 
-Esta iteración la empezamos a desarrollar el 5 de Noviembre, después de la tercera reunión y tras haber fijado una planificación. 
+Esta iteración la empezamos a desarrollar el 2 de Noviembre, después de la tercera reunión y tras haber fijado una planificación. 
 Se realizaron los diagramas de requisitos, casos de uso, análisis y diseño en sus correspondientes fechas y se subieron al siguiente archivo de Google Drive: https://drive.google.com/drive/folders/1jaoXweEGtaZASkMAMtolTE1sAuriNibP
 
 ## Diagrama de Requisitos
