@@ -1,1 +1,28 @@
-Iteracion 2
+Empleadas: Ana Díaz Muñoz y Guiomar Pareja de Diego.
+
+Para realizar la iteración 2 hemos leído varias veces el proyecto para tener una idea clara sobre el mismo. 
+Además hemos realizado numerosas reuniones que nos han permitido llegar a un consenso con el resto de miembros del grupo, y hemos analizado la iteración 1 para tener una idea clara de la metodología que se ha usado anteriormente.
+
+Los diagramas que se decidieron hacer al igual que en la iteración 1 son:
+ Fase de requisitos: diagrama de requisitos.
+ Fase de análisis: diagrama de casos de uso y diagramas de análisis de la parte estática.
+ Fase de diseño: diagrama de clases.
+ 
+Esta iteración la empezamos a desarrollar el 11 de noviembre, después de haber revisado la iteración 1, como hemos explicado antes.
+Los diagramas que se realizaron se subieron a Google Drive y se pueden encontrar en: https://drive.google.com/drive/u/0/folders/1DLR_Tx43WDoQLgcQpzCy_Fe4nBOUjq-3
+
+
+***
+###  **DIAGRAMA DE REQUISITOS**
+
+ En el diagrama de requisitos establecimos los siguiente:
+ -Gestionar mesa
+ -
+ -
+ -
+Todo ello fue finalmente decidido en las reuniones, donde debatimos diferentes puntos de vista.
+
+### DIAGRAMA DE CDU Y ANÁLISIS DE LA PARTE ESTÁTICA
+
+ Después de haber realizado el diagrama de requisitos, procedimos a realizar el diagrama de casos de uso, en el que tuvimos numerosas 
+
