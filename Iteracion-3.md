@@ -7,7 +7,7 @@ Los diagramas que se decidieron hacer fueron los siguientes:
 * Fase de diseño: diagrama de clases.
 
 Esta iteración la realizaron el grupo 1 (Sergio Cañadillas Pérez y Víctor Martín Alonso). Se deberían haber desarrollado la iteración 2 y 3 en la misma prioridad, pero se realizó primero esta iteración debido al retraso de la iteración 2.
-Comenzamos antes de fecha la iteración debido a los dos compañeros de la iteración tenían más tiempo para dedicarse esa semana y producir un retraso en las siguientes entregas.
+Comenzamos antes de fecha la iteración debido a los dos compañeros de la iteración tenían más tiempo para dedicarse esa semana y no producir un retraso en las siguientes entregas.
 
 Esta iteración la empezamos a desarrollar el 5 de Noviembre, después de la tercera reunión y tras haber fijado una planificación. Se realizaron los diagramas de requisitos, casos de uso, análisis y diseño en sus correspondientes fechas y se subieron al siguiente archivo de Google Drive: https://drive.google.com/drive/folders/1n1bucA7EFIjuqg1ogbUJFFP_cwNZ2IkJ
 
