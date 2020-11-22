@@ -10,3 +10,9 @@ Esta iteración la realizaron el grupo 1 (Sergio Cañadillas Pérez y Víctor Ma
 
 Esta iteración la empezamos a desarrollar el 5 de Noviembre, después de la tercera reunión y tras haber fijado una planificación. Se realizaron los diagramas de requisitos, casos de uso, análisis y diseño en sus correspondientes fechas y se subieron al siguiente archivo de Google Drive: https://drive.google.com/drive/folders/1n1bucA7EFIjuqg1ogbUJFFP_cwNZ2IkJ
 
+Diagrama de Requisitos
+Se realizó después de la cuarta reunión. Hemos establecido los cuatro requisitos: actualizar la base de datos del almacén y aprovisionar el almacén. Todo queda reflejado en el siguiente enlace https://drive.google.com/drive/u/0/folders/1ZtzOr6U24cJMQzoI2Qn5PxGCNBywbbBM
+
+Diagrama de Casos de Uso
+
+
