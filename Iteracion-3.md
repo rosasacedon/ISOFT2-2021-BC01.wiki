@@ -26,4 +26,4 @@ Todo queda reflejado en el siguiente enlace: https://drive.google.com/drive/u/0/
 Se realizó el día 8 de Noviembre con el diagrama de Clases de Diseño. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. Todo queda reflejado en el siguiente enlace: https://drive.google.com/drive/u/0/folders/103Ui1XFx4dtWa9Ov1anmE6uSrGmf0zY6
 Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
 
-El día 9 de Noviembre se cerraron los 3 issues.
+El día 9 de Noviembre se cerraron los 3 issues, entregándose dentro del plazo establecido, aunque antes de fecha.
