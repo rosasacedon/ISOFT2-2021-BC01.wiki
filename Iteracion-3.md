@@ -29,4 +29,4 @@ Solo hubo una única versión, ya que todos los integrantes vieron que nuestra s
 El día 9 de Noviembre se cerraron los 3 issues, entregándose dentro del plazo establecido, aunque antes de fecha.
 
 **Archivo .vpp con todos los diagramas definitivos de la iteración**
-Todo queda reflejado en el siguiente enlace: https://drive.google.com/drive/u/0/folders/1heyH1QLladdHgU924bbxVkj5kEFV-rtB
+Tras la reunión del pasado 10 de Noviembre, se mostraron los diagramas a todos los integrantes del proyecto para que nos dieran su versión final y realizar un único archivo .vpp y desde el que poder generar código desde Visual Paradigm. Enlace a la carpeta Drive: https://drive.google.com/drive/u/0/folders/1heyH1QLladdHgU924bbxVkj5kEFV-rtB
