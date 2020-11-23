@@ -27,3 +27,6 @@ Se realizó el día 8 de Noviembre con el diagrama de Clases de Diseño. Se subi
 Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
 
 El día 9 de Noviembre se cerraron los 3 issues, entregándose dentro del plazo establecido, aunque antes de fecha.
+
+**Archivo .vpp con todos los diagramas definitivos de la iteración**
+Todo queda reflejado en el siguiente enlace: https://drive.google.com/drive/u/0/folders/1heyH1QLladdHgU924bbxVkj5kEFV-rtB
