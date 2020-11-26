@@ -31,10 +31,15 @@ Todo ello fue finalmente decidido en las reuniones, donde debatimos diferentes p
 
  Después de haber realizado el diagrama de requisitos, procedimos a realizar el diagrama de casos de uso, en el que tuvimos diferentes opiniones y llegamos a un consenso, estableciendo finalmente:
 
--Camarero(actor): Anotarían el número de mesa que a su vez conlleva anotar la comanda y finalmente validarla.
+* Camarero(actor): Anotarían el número de mesa que a su vez conlleva anotar la comanda y finalmente validarla.
+* Cocina(actor): Recibe los platos y además avisa para servir.
+* Barra(actor): Recibe la bebida y también avisa para servir.
 
--Cocina(actor): Recibe los platos y además avisa para servir.
+Y después de llegar a una solución del diagrama que hemos explicado con anterioridad, pensamos en realizar un diagrama de análisis de comunicación, porque nos parecía que podría ser una mejor aproximación al resultado final, pero debido a algunos problemas al realizar ese diagrama en otra iteración nuestro equipo decidió que realizaríamos un diagrama de análisis de la parte estática.
 
--Barra(actor): Recibe la bebida y también avisa para servir.
+En el encontramos 3 partes:
+* Interfaz del camarero, que mediante el control se gestionará 
+
+### DIAGRAMA DE CDU Y ANÁLISIS DE LA PARTE ESTÁTICA
 
 
