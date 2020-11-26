@@ -18,12 +18,12 @@ Los diagramas que se realizaron se subieron a Google Drive y se pueden encontrar
  En el diagrama de requisitos establecimos los siguiente:
 > 
 
- -Gestionar mesa.
- -Seleccionar el número de mesa.
- -Anotar comanda.
- -Validar comanda.
- -Avisar a camarero desde cocina.
- -Avisar a camarero desde barra.
+ Gestionar mesa.
+ Seleccionar el número de mesa.
+ Anotar comanda.
+ Validar comanda.
+ Avisar a camarero desde cocina.
+ Avisar a camarero desde barra.
 
 Todo ello fue finalmente decidido en las reuniones, donde debatimos diferentes puntos de vista.
 
