@@ -16,6 +16,7 @@ Los diagramas que se realizaron se subieron a Google Drive y se pueden encontrar
 ###  **DIAGRAMA DE REQUISITOS**
 
  En el diagrama de requisitos establecimos los siguiente:
+> 
 
  -Gestionar mesa.
  -Seleccionar el número de mesa.
