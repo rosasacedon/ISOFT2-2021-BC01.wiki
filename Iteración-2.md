@@ -16,12 +16,14 @@ Los diagramas que se realizaron se subieron a Google Drive y se pueden encontrar
 ###  **DIAGRAMA DE REQUISITOS**
 
  En el diagrama de requisitos establecimos los siguiente:
+
  -Gestionar mesa.
  -Seleccionar el número de mesa.
  -Anotar comanda.
  -Validar comanda.
  -Avisar a camarero desde cocina.
  -Avisar a camarero desde barra.
+
 Todo ello fue finalmente decidido en las reuniones, donde debatimos diferentes puntos de vista.
 
 ### DIAGRAMA DE CDU Y ANÁLISIS DE LA PARTE ESTÁTICA
@@ -29,7 +31,9 @@ Todo ello fue finalmente decidido en las reuniones, donde debatimos diferentes p
  Después de haber realizado el diagrama de requisitos, procedimos a realizar el diagrama de casos de uso, en el que tuvimos diferentes opiniones y llegamos a un consenso, estableciendo finalmente:
 
 -Camarero(actor): Anotarían el número de mesa que a su vez conlleva anotar la comanda y finalmente validarla.
+
 -Cocina(actor): Recibe los platos y además avisa para servir.
+
 -Barra(actor): Recibe la bebida y también avisa para servir.
 
 
