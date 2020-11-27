@@ -40,6 +40,5 @@ Y después de llegar a una solución del diagrama que hemos explicado con anteri
 En el encontramos 3 partes:
 * Interfaz del camarero, que mediante el control se gestionará 
 
-### DIAGRAMA DE CDU Y ANÁLISIS DE LA PARTE ESTÁTICA
-
+### DIAGRAMA DE CLASES
 
