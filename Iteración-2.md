@@ -45,7 +45,7 @@ Por último, la clase interfaz del camarero, 'comprueba ingredientes del almacé
 
 * La interfaz de la cocina, que mediante la clase control 'avisar' relacionada con la clase entidad llamada 'platos', simplemente se encargará de avisar al camarero de mesa correspondiente sobre los platos ya preparados y listos para servir.
 
-*La interfaz de la barra, correspondiente a los camareros que se encuentran en la barra preparando las bebidas, mediante la clase control 'avisar' relacionada con la clase entidad llamada 'bebidas', simplemente se encargará de avisar al camarero correspondiente sobre las bebidas que se encuentren ya preparadas y listas para servir.
+* La interfaz de la barra, correspondiente a los camareros que se encuentran en la barra preparando las bebidas, mediante la clase control 'avisar' relacionada con la clase entidad llamada 'bebidas', simplemente se encargará de avisar al camarero correspondiente sobre las bebidas que se encuentren ya preparadas y listas para servir.
 
 
 ### DIAGRAMA DE CLASES
