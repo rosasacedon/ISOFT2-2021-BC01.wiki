@@ -41,4 +41,10 @@ En el encontramos 3 partes:
 * Interfaz del camarero, que mediante el control se gestionará 
 
 ### DIAGRAMA DE CLASES
+ 
+Hemos realizado el diagrama de clases de la iteración 2, para ello hemos divido la iteración en 3 capas: Presentación, dominio y persistencia.
+
+En la capa de **Presentación** encontramos la interfaz de Camarero y de Cocina, a partir de la cual el usuario interactuará con la capa de dominio.
+La capa de **Dominio** constará de Mesa, Gestor_Camarero_Sala, Camarero (Sala y Barra), Cocina, Gestor_Cocina, Platos, Bebida y finalmente Comanda, que es la que se relacionará con la capa de persistencia.
+En la capa de **Persistencia** se relacionará la Comanda con la BBDD. 
 
