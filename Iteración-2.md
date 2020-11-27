@@ -44,7 +44,17 @@ En el encontramos 3 partes:
  
 Hemos realizado el diagrama de clases de la iteración 2, para ello hemos divido la iteración en 3 capas: Presentación, dominio y persistencia.
 
-En la capa de **Presentación** encontramos la interfaz de Camarero y de Cocina, a partir de la cual el usuario interactuará con la capa de dominio.
-La capa de **Dominio** constará de Mesa, Gestor_Camarero_Sala, Camarero (Sala y Barra), Cocina, Gestor_Cocina, Platos, Bebida y finalmente Comanda, que es la que se relacionará con la capa de persistencia.
-En la capa de **Persistencia** se relacionará la Comanda con la BBDD. 
+* En la capa de **Presentación** encontramos la interfaz de Camarero y de Cocina, a partir de la cual el usuario interactuará con la capa de dominio.
+* La capa de **Dominio** constará de Mesa, Gestor_Camarero_Sala, Camarero (Sala y Barra), Cocina, Gestor_Cocina, Platos, Bebida y finalmente Comanda, que es la que se relacionará con la capa de persistencia.
+* En la capa de **Persistencia** se relacionará la Comanda con la BBDD. 
+
+### ARCHIVO .VPP CON TODOS LOS DIAGRAMAS DEFINITIVOS DE LA ITERACIÓN
+ 
+Hemos hecho una recopilación de todos los diagramas definitivos de la iteración 2, que los podemos encontrar en 
+https://drive.google.com/drive/folders/1DLR_Tx43WDoQLgcQpzCy_Fe4nBOUjq-3 
+
+### CÓDIGO JAVA
+
+
+
 
