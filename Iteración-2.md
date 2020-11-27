@@ -38,7 +38,7 @@ Todo ello fue finalmente decidido en las reuniones, donde debatimos diferentes p
 
 Y después de llegar a una solución del diagrama que hemos explicado con anterioridad, pensamos en realizar un diagrama de análisis de comunicación, porque nos parecía que podría ser una mejor aproximación al resultado final, pero debido a algunos problemas al realizar ese diagrama en otra iteración nuestro equipo decidió que realizaríamos un diagrama de análisis de la parte estática.
 
-En el encontramos 3 partes:
+En él encontramos 3 partes:
 * La interfaz del camarero, que mediante la clase control 'registrar hora de inicio de estado', el sistema registra en la clase entidad 'mesa' la hora de inicio en la que el camarero empieza a atender una mesa específica.
 La clase interfaz del camarero, también se relaciona con la clase control 'avisar' y, a trevés de la misma, con la clase entidad comanda. Esta clase control realizará la acción de avisar a la cocina sobre la comanda solicitada por una mesa específica.
 Por último, la clase interfaz del camarero, 'comprueba ingredientes del almacén' que es la clase control, se relaciona con la entidad llamada 'almacén'. Esta funcionalidad comprobará los ingredientes para los siguientes platos solicitados por la mesa, puesto que si no se dispone en el almacén de ingredientes suficientes para cierto plato, no estará permitido por el sistema añadir dicho plato a la comanda. 
