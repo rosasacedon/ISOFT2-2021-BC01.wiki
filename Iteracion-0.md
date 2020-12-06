@@ -15,3 +15,6 @@ Debido a que veiamos que estabamos retrasados, vimos la posibilidad de modificar
 ***
 Despues de hablar con Ismael, nos dimos cuenta del error que habiamos hecho ya que con la planificacion que estabamos haciendo no habia un orden y no habia secuencialidad, por lo que decidimos rehacer la planificacion a una version que es la que se aprobo en una reunion extraordinaria el 10 de noviembre, que quedo reflejado en un documento a parte que es este: https://docs.google.com/document/d/1eB_MUy1nX-x5WQPah1IsOvclCDVl1hGlibo5zS5tkCw/edit
 
+***
+El día 25/11 el grupo 1 solicitó una reunión, en la que nos explicó que no quería un diagrama general de requisitos, casos de uso, clases de análisis ni clases de diseño y nos aconsejó hacerlo por colores en el que cada color significa una iteración o en la especificación de cada diagrama, ya que nosotros lo teníamos en un documento. En la reunión del 28/11 acordamos hacerlo por la especificación de cada diagrama pero nos dimos cuenta que no cuadraría la fecha de creación y de modificación con la planificación. Lo cual en la reunión del día 5/12 acordamos realizarlo en un documento que posteriormente se lo comentamos a Ismael el cambio y justificándolo por correo. 
+
