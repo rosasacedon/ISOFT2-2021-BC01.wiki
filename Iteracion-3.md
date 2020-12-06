@@ -13,10 +13,7 @@ Esta iteración la empezamos a desarrollar el 5 de Noviembre y finalizó el 9 de
 
 ## Requisitos
 
-Trabajadores
-
-   **Sergio Cañadillas Pérez**
-   **Víctor Martín Alonso**
+Trabajadores: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso**
 
 **Diagrama de Requisitos:**
 
