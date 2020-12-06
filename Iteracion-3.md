@@ -34,7 +34,7 @@ El día 9 de Noviembre se cerraron los 3 issues, entregándose dentro del plazo 
 **Archivo .vpp con todos los diagramas definitivos de la iteración**
 Tras la reunión del pasado 10 de Noviembre, se mostraron los diagramas a todos los integrantes del proyecto para que nos dieran su versión final y realizar un único archivo .vpp y desde el que poder generar código desde Visual Paradigm. Enlace a la carpeta Drive: https://drive.google.com/file/d/1YHAyeVJg3TYhGavW3fK75bxAUdELR0ic/view?usp=sharing
 
-##Implementación
+## Implementación
 Esta disciplina la realizó el grupo de trabajo 2
 
 
@@ -42,7 +42,7 @@ Esta disciplina la realizó el grupo de trabajo 2
 
 
 
-##Testing
+## Testing
 Esta disciplina la realizó el grupo de trabajo 3
 
 
