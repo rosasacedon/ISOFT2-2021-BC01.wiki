@@ -2,8 +2,8 @@ En la iteración 3 hemos diseñado los diagramas que se han visto necesarios par
 
 Los diagramas que se decidieron hacer fueron los siguientes:
 
-* Fase de requisitos: diagrama de requisitos.
-* Fase de análisis: diagrama de casos de uso y diagramas de análisis de la parte estática.
+* Fase de requisitos: diagrama de requisitos y diagrama de casos de uso.
+* Fase de análisis: diagrama de clases de la parte estática.
 * Fase de diseño: diagrama de clases.
 
 Esta iteración la realizaron el grupo 1 (Sergio Cañadillas Pérez y Víctor Martín Alonso). Se deberían haber desarrollado la iteración 2 y 3 en la misma prioridad, pero se realizó primero esta iteración debido al retraso de la iteración 2.
@@ -33,3 +33,18 @@ El día 9 de Noviembre se cerraron los 3 issues, entregándose dentro del plazo 
 
 **Archivo .vpp con todos los diagramas definitivos de la iteración**
 Tras la reunión del pasado 10 de Noviembre, se mostraron los diagramas a todos los integrantes del proyecto para que nos dieran su versión final y realizar un único archivo .vpp y desde el que poder generar código desde Visual Paradigm. Enlace a la carpeta Drive: https://drive.google.com/file/d/1YHAyeVJg3TYhGavW3fK75bxAUdELR0ic/view?usp=sharing
+
+##Implementación
+Esta disciplina la realizó el grupo de trabajo 2
+
+
+
+
+
+
+##Testing
+Esta disciplina la realizó el grupo de trabajo 3
+
+
+
+
