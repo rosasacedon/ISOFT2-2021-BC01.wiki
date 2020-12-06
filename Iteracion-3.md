@@ -13,7 +13,7 @@ Esta iteración la empezamos a desarrollar el 5 de Noviembre y finalizó el 9 de
 
 ## Requisitos
 
-Trabajadores: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso**
+* Trabajadores: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso**
 
 **Diagrama de Requisitos:**
 
@@ -30,14 +30,14 @@ Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/11a
 
 ## Análisis
 
-Trabajadores: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso**
+* Trabajadores: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso**
 
 **Clase fase de análisis:**
 Se subio el día 7 de Noviembre el diagrama de Clases de Análisis. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. https://drive.google.com/file/d/1Ck_OUH33OUBMTRzCgWNa1a0xulj22OTR/view?usp=sharing
 
 ## Diseño
 
-Trabajadores: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso**
+* Trabajadores: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso**
 
 **Diagrama de Clases de Diseño:**
 Se realizó el día 8 de Noviembre con el diagrama de Clases de Diseño. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. Todo queda reflejado en el siguiente enlace:https://drive.google.com/file/d/1HfqJczimwhtCpdgDy_IBsz3_gj8W_VUc/view?usp=sharing
@@ -50,7 +50,7 @@ Tras la reunión del pasado 10 de Noviembre, se mostraron los diagramas a todos 
 
 ## Implementación
 
-Trabajadores: **Ana Díaz Muñoz y** **Guiomar Pareja de Diego**
+* Trabajadoras: **Ana Díaz Muñoz y** **Guiomar Pareja de Diego**
 
 
 
@@ -59,7 +59,7 @@ Trabajadores: **Ana Díaz Muñoz y** **Guiomar Pareja de Diego**
 
 ## Testing
 
-Trabajadores: **Rosa María Sacedón Ortega y** **Marta Gallego Adán**
+* Trabajadoras: **Rosa María Sacedón Ortega y** **Marta Gallego Adán**
 
 
 
