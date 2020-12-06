@@ -13,11 +13,28 @@ Esta iteración la empezamos a desarrollar el 5 de Noviembre y finalizó el 9 de
 
 ## Requisitos
 
+Trabajadores
+
+   **Sergio Cañadillas Pérez**
+   **Víctor Martín Alonso**
+
 **Diagrama de Requisitos:**
+
+Trabajadores
+
+   **Sergio Cañadillas Pérez**
+   **Víctor Martín Alonso**
+
 Se realizó después de la cuarta reunión, el día 5 de Noviembre se analizó la iteración 3 y se realizó el diagrama de requisitos. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/11aGExv3P1GRZF20Nlafsw92YzZ48MWDE/view?usp=sharing
 Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
 
 **Diagrama de Casos de Uso:**
+
+Trabajadores
+
+   **Sergio Cañadillas Pérez**
+   **Víctor Martín Alonso**
+
 Se subio el día 6 de Noviembre el diagrama de Casos de Uso. Se subió para que todos los/as integrantes del grupo vieran nuestra solución.
 Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
 
@@ -26,10 +43,20 @@ Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/11a
 
 ## Análisis
 
+Trabajadores
+
+   **Sergio Cañadillas Pérez**
+   **Víctor Martín Alonso**
+
 **Clase fase de análisis:**
 Se subio el día 7 de Noviembre el diagrama de Clases de Análisis. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. https://drive.google.com/file/d/1Ck_OUH33OUBMTRzCgWNa1a0xulj22OTR/view?usp=sharing
 
 ## Diseño
+
+Trabajadores
+
+   **Sergio Cañadillas Pérez**
+   **Víctor Martín Alonso**
 
 **Diagrama de Clases de Diseño:**
 Se realizó el día 8 de Noviembre con el diagrama de Clases de Diseño. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. Todo queda reflejado en el siguiente enlace:https://drive.google.com/file/d/1HfqJczimwhtCpdgDy_IBsz3_gj8W_VUc/view?usp=sharing
