@@ -8,5 +8,6 @@ Aqui esta la documentación relativa al desarrollo de la practica, con el siguie
 * Actas
      - Reuniones ordinarias.
      - Reuniones extraordinarias.
+     - Planificación y calendario.
 * Conclusiones
 * Opinion personal
