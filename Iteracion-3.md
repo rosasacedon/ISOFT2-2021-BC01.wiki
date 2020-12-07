@@ -1,11 +1,3 @@
-En la iteración 3 hemos diseñado los diagramas que se han visto necesarios para poder desarrollar el proyecto.
-
-Los diagramas que se decidieron hacer fueron los siguientes:
-
-* Fase de requisitos: diagrama de requisitos y diagrama de casos de uso.
-* Fase de análisis: diagrama de clases de la parte estática.
-* Fase de diseño: diagrama de clases.
-
 Esta iteración la realizaron el grupo 1 (Sergio Cañadillas Pérez y Víctor Martín Alonso). Se deberían haber desarrollado la iteración 2 y 3 en la misma prioridad, pero se realizó primero esta iteración debido al retraso de la iteración 2.
 Comenzamos antes de fecha la iteración debido a los dos compañeros de la iteración tenían más tiempo para dedicarse esa semana y no producir un retraso en las siguientes entregas.
 
