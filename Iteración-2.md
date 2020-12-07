@@ -1,7 +1,7 @@
 Empleadas: Ana Díaz Muñoz y Guiomar Pareja de Diego.
 
 Para realizar la iteración 2 hemos leído varias veces el proyecto para tener una idea clara sobre el mismo. 
-Además hemos realizado numerosas reuniones que nos han permitido llegar a un consenso con el resto de miembros del grupo, y hemos analizado la iteración 1 para tener una idea clara de la metodología que se ha usado anteriormente. En esta iteración nos han ayudado miembros de los otros dos grupos a entregar las modificaciones correctamente y a tiempo que se comentaban en las reuniones ordinarias.
+Además hemos realizado numerosas reuniones que nos han permitido llegar a un consenso con el resto de miembros del grupo, y hemos analizado la iteración 1 para tener una idea clara de la metodología que se ha usado anteriormente. En esta iteración nos han ayudado miembros de los grupos de trabajo 1 y 3 a entregar las modificaciones correctamente y a tiempo que se comentaban en las reuniones ordinarias y se han encargado de revisar el trabajo del grupo de trabajo 2.
 
 Los diagramas que se decidieron hacer al igual que en la iteración 1 son:
  * Fase de requisitos: diagrama de requisitos.
