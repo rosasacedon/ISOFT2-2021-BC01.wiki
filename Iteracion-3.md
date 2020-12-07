@@ -42,7 +42,7 @@ Se subió el día 7 de Noviembre el diagrama de Clases de Análisis. Se subió p
 
 **Diagrama de Clases de Diseño:**
 
-Se realizó el día 8 de Noviembre con el diagrama de Clases de Diseño. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. Todo queda reflejado en el siguiente enlace:https://drive.google.com/file/d/1HfqJczimwhtCpdgDy_IBsz3_gj8W_VUc/view?usp=sharing
+Se realizó el día 8 de Noviembre con el diagrama de Clases de Diseño. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/1HfqJczimwhtCpdgDy_IBsz3_gj8W_VUc/view?usp=sharing
 Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
 
 El día 9 de Noviembre se cerraron los 3 issues, entregándose dentro del plazo establecido, aunque antes de fecha.
