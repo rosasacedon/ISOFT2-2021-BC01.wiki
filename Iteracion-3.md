@@ -22,7 +22,7 @@ Solo hubo una única versión, ya que todos los integrantes vieron que nuestra s
 
 **Diagrama de Casos de Uso:**
 
-Se subio el día 6 de Noviembre el diagrama de Casos de Uso. Se subió para que todos los/as integrantes del grupo vieran nuestra solución.
+Se subió el día 6 de Noviembre el diagrama de Casos de Uso. Se subió para que todos los/as integrantes del grupo vieran nuestra solución.
 Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
 
 Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
@@ -32,14 +32,16 @@ Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/11a
 
 * Trabajadores: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso**
 
-**Clase fase de análisis:**
-Se subio el día 7 de Noviembre el diagrama de Clases de Análisis. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. https://drive.google.com/file/d/1Ck_OUH33OUBMTRzCgWNa1a0xulj22OTR/view?usp=sharing
+**Diagrama clases de análisis:**
+
+Se subió el día 7 de Noviembre el diagrama de Clases de Análisis. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. https://drive.google.com/file/d/1Ck_OUH33OUBMTRzCgWNa1a0xulj22OTR/view?usp=sharing
 
 ## Fase de Diseño
 
 * Trabajadores: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso**
 
 **Diagrama de Clases de Diseño:**
+
 Se realizó el día 8 de Noviembre con el diagrama de Clases de Diseño. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. Todo queda reflejado en el siguiente enlace:https://drive.google.com/file/d/1HfqJczimwhtCpdgDy_IBsz3_gj8W_VUc/view?usp=sharing
 Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
 
