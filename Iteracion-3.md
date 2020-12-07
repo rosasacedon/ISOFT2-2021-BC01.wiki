@@ -49,7 +49,7 @@ El día 9 de Noviembre se cerraron los 3 issues, entregándose dentro del plazo 
 
 * Trabajadoras: **Ana Díaz Muñoz y** **Guiomar Pareja de Diego**
 
-
+El grupo de trabajo 2 en la reunión ordinaria del día 05/12 le comunicaron las clases y métodos que iban a implementar para que el grupo de trabajo 3 hiciera el testing correspondiente.
 
 
 
