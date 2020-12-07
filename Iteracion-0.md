@@ -6,9 +6,10 @@ En esta iteracion 0, diseñamos una planificacion basandonos en los siguientes s
     * Grupo r3: Marta Gallego Adán y Rosa María Sacedón Ortega.
 3. Cada equipo se encarga de 1 tarea.
 4. Cada grupo se encarga de revisar las fases de los otros grupos (sobre todo el grupo 1 y 3 se han encargado de revisar el trabajo de todos los grupos).
-La planificacion resultante se encuentra en el anexo del acta de la tercera reunion: https://docs.google.com/document/d/1zHrHs9GWVtP4_BCzghsVHvo_IWBvPpyW/edit
 
-Decir que se tardo 3 reuniones debido a que al principio nos costo ver cual era la forma de hacer una planificacion buena, en el anexo estaria la planificacion version 1.0.0.
+La planificación resultante se encuentra en el anexo del acta de la tercera reunion: https://docs.google.com/document/d/1zHrHs9GWVtP4_BCzghsVHvo_IWBvPpyW/edit
+
+Decir que se tardo 3 reuniones debido a que al principio nos costo ver cual era la forma de hacer una planificacion buena, en el anexo estaria la planificación versión 1.0.0.
 
 ***
 Debido a que veiamos que estabamos retrasados, vimos la posibilidad de modificar la planificacion y repartir las horas de cada fase entre todos, con lo que en el anexo del acta de la siguiente reunion, cambiamos la planificacion a la version 1.0.1, que esta en el anexo del acta: https://docs.google.com/document/d/1IzP50gRgm0o9P4-oTUrvZlqfLWvvbR7O/edit 
