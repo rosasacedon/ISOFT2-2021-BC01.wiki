@@ -77,8 +77,11 @@ Empleados: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso.**
 
 El grupo de trabajo 1 en la reunión ordinaria del día 05/12 le comunicaron las clases y métodos que iban a implementar para que el grupo de trabajo 2 hiciera el testing correspondiente.
 Esta fase empezó el día 18/11 con la generación del código que genera el diagrama de clases de diseño del archivo .vpp y se subió al repositorio la primera versión del código generado por el módulo Maven. 
-Entre el día 18/11 y 27/11 seguimos trabajando con la versión 1.0.0 y el día 27/11 subimos al repositorio la versión 1.0.1 del código.
-Entre el día 27/11 y 4/12 seguimos trabajando con la versión 1.0.1 y el día 4/12 subimos al repositorio al versión 1.0.2 del código.
+El día 19/11 subimos el código generado por el diagrama de clases de diseño en un módulo maven la versión 1.0.0 del código.
+Entre el día 19/11 y 27/11 seguimos trabajando con la versión 1.0.0 y el día 27/11 subimos al repositorio la versión 1.0.1 del código.
+Entre el día 27/11 y 4/12 seguimos trabajando con la versión 1.0.1 y el día 4/12 subimos al repositorio la versión 1.0.2 del código.
+Entre el día 4/12 y 7/12 seguimos trabajando con la versión 1.0.2 y el día 7/12 subimos al repositorio la versión 1.0.3 del código.
+Entre el día 7/12 y 8/12 seguimos trabajando con la versión 1.0.3 y el día 8/12 acabamos la implementación con la versión 1.0.4 y cerramos el issue.
 
 ## Testing
 
