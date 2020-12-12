@@ -59,6 +59,6 @@ Hemos encontrado 1 base de datos en el paquete de persistencia que aparecen en e
 
 - AgenteBBDD.
 
-Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/1HfqJczimwhtCpdgDy_IBsz3_gj8W_VUc/view?usp=sharing
+Todo queda reflejado en el siguiente enlace: https://drive.google.com/drive/u/0/folders/1FtJcul31dMVZo-ksnzs0IhXmpU5sQEON
 
-El día 15 de Noviembre se cerraron los 3 issues, entregándose dentro del plazo establecido, aunque antes de fecha.
+El día 15 de Noviembre se cerró el issue, entregándose dentro del plazo establecido, aunque antes de fecha.
