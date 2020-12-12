@@ -11,11 +11,11 @@ En esta iteración 0, diseñamos una planificación basándonos en los siguiente
 
 La planificación resultante se encuentra en el anexo del acta de la tercera reunión: https://docs.google.com/document/d/1zHrHs9GWVtP4_BCzghsVHvo_IWBvPpyW/edit
 
-Decir que se tardo 3 reuniones debido a que al principio nos costo ver cual era la forma de hacer una planificación buena, en el anexo estaría la planificación versión 1.0.0.
+Decir que se tardó 3 reuniones debido a que al principio nos costo ver cual era la forma de hacer una planificación buena, gracias a una reunión realizada con el jefe que nos guió, en el anexo estaría la planificación versión 1.0.0.
 
 ***
 
-En cuanto a las actas realizadas durante el desarrollo del proyecto se encuentran en una carpeta en Google Drive, al igual que los diagramas. En esta carpeta podemos encontrar tres subcarpetas: una relacionada con la planificación definitiva y el calendario correspondiente a las implementaciones del código en java; otra carpeta con todas las reuniones ordinarias (los sábados); y otra con las reuniones extraordinarias que hemos mantenido en días puntuales durante la semana de trabajo. El enlace a dicha carpeta es: https://drive.google.com/drive/folders/1P2WM56tv45RzjlzzBI-uefWZc3jJzS9P
+En esta carpeta en Google Drive podemos encontrar dos subcarpetas: una relacionada con la información de cada iteración, en la que se divide en 5 carpetas que contienen las disciplinas de cada iteración y otra relacionada con la planificación definitiva y el calendario, las reuniones ordinarias (los sábados); y otra con las reuniones extraordinarias que hemos mantenido en días puntuales durante la semana de trabajo. El enlace a dicha carpeta es: https://drive.google.com/drive/folders/1P2WM56tv45RzjlzzBI-uefWZc3jJzS9P
 
 ***
 Debido a que veíamos que estábamos retrasados, vimos la posibilidad de modificar la planificación y repartir las horas de cada fase entre todos, con lo que en el anexo del acta de la siguiente reunión, cambiamos la planificación a la versión 1.0.1, que esta en el anexo del acta: https://docs.google.com/document/d/1IzP50gRgm0o9P4-oTUrvZlqfLWvvbR7O/edit 
