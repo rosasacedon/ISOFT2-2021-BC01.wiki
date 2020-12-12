@@ -33,3 +33,32 @@ En el diagrama de casos de uso podemos ver que tenemos al actor <<camarero>> que
 
 Enlace -> https://drive.google.com/drive/folders/1BY3QDl-Dlx0G-SsDcEimMJF27IYvsFY9 
 
+## Fase de Diseño
+
+* Trabajadores: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso**
+
+**Diagrama de Clases de Diseño:**
+
+Se empezó a desarrollar el día 14 de Noviembre con el diagrama de Clases de Diseño. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
+
+Lo hemos divido en vista-modelo-controlador.
+
+Hemos encontrado 1 interfaz en el paquete de presentación que aparecen en el diagrama. Esta es la siguiente:
+
+- IU_camarero.
+
+Hemos encontrado 5 clases en el paquete de dominio que aparecen en el diagrama. Estos son los siguientes:
+
+- gestor_camarero.
+- camarero.
+- cliente.
+- mesa.
+- cuenta.
+
+Hemos encontrado 1 base de datos en el paquete de persistencia que aparecen en el diagrama. Este es el siguiente:
+
+- AgenteBBDD.
+
+Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/1HfqJczimwhtCpdgDy_IBsz3_gj8W_VUc/view?usp=sharing
+
+El día 15 de Noviembre se cerraron los 3 issues, entregándose dentro del plazo establecido, aunque antes de fecha.
