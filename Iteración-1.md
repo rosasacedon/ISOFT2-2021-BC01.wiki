@@ -19,13 +19,13 @@ A continuación, vamos a explicar detalladamente las diferentes fases con todo l
 
 Analizando las especificaciones mostradas en campus virtual, hemos encontrado cuatro requisitos funcionales que deben estar en el diagrama. Estos son los siguientes: 
 
-   Asignar mesa -> el jefe de sala debe asignar una mesa cuando un cliente avisa para realizar una reserva.
+   * Asignar mesa -> el jefe de sala debe asignar una mesa cuando un cliente avisa para realizar una reserva.
 
-   Cancelación mesas -> cuando el cliente no va a poder asistir a la comida/cena que había reservado, lo comunica.
+   * Cancelación mesas -> cuando el cliente no va a poder asistir a la comida/cena que había reservado, lo comunica.
    
-   Asignación camarero -> cuando un cliente realiza una reserva y se asigna una mesa, también se le asignará un camarero para que les tome nota y sirva la comanda. 
+   * Asignación camarero -> cuando un cliente realiza una reserva y se asigna una mesa, también se le asignará un camarero para que les tome nota y sirva la comanda. 
 
-   Gestión estado mesas -> una mesa va a ir variando el estado en el que se encuentra, pasando de esta manera de reservada a ocupada, después pidiendo... 
+   * Gestión estado mesas -> una mesa va a ir variando el estado en el que se encuentra, pasando de esta manera de reservada a ocupada, después pidiendo... 
 
 Para poder entender los cambios de estados, se ha elaborado un diagrama de estados en el que se muestran todas las transiciones. 
 
@@ -33,11 +33,9 @@ Para poder entender los cambios de estados, se ha elaborado un diagrama de estad
 
 Por otro lado, en el diagrama de casos de uso hemos declarado dos actores: Jefe de sala y Camarero. El jefe de sala va a tener un caso de uso que se denomina <<Asignar mesa>> y el cual tiene dos includes: uno a <<gestión estado mesas>> y otro a <<asignar camarero>>. Estos includes se han declarado porque para poder gestionar el estado en el que se cuentra una mesa y para poder asignar un camarero, primero se ha tenido que asignar una mesa para un cliente determinado.
 
-Enlace a los archivos vpp que se han realizado hasta llegar al resultado final. https://drive.google.com/drive/folders/1yiquaaDMgqjdK8xhhwPM2TVNgLLvNM4V
-
 Empezamos a desarrollar la primera versión después de la tercera reunión y manteniendo videollamadas entre nosotras para poder debatir y llegar a una solución más completa. Tras ver las modificaciones que realizaron Sergio y Víctor en la versión 1.0.1, nos dimos cuenta de los errores que habíamos comentido y los modificamos. Tras una tutoría que mantuvieron los miembros del equipo 1 (Sergio y Víctor) con Ismael, nos explicaron que todos los casos de uso deben de estar dentro de un sistema y, finalmente, quedó reflejado en el archivo vpp en el que se encuentran todos los diagramas unificados para poder generar el código. 
  
-Enlace al archivo Drive: https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM
+Todo queda reflejado en el siguiente enlace al archivo Drive: https://drive.google.com/drive/folders/1yiquaaDMgqjdK8xhhwPM2TVNgLLvNM4V
 
 ## Análisis 
 
@@ -56,12 +54,11 @@ En el mismo día Sergio y Victor realizaron otra versión de nuestros diagramas 
 
 **Diagrama de Clases:**
 
-Empezamos a diseñar el diagrama el mismo día que el de análisis. Quedan reflejados los diseños en el siguiente enlace: https://drive.google.com/drive/folders/1uqfwx6-bN2BGMu6MjlCg8MUMRBDKvGC_ 
-
-Tras una primera versión de lluvia de ideas que realizamos tanto Marta como Rosa, decimos que no disponíamos del material necesario de la asignatura ISO I, y por eso realizamos la versión 1.0.0 en la que sólo dejamos reflejado los acuerdos a los que habíamos llegado. Pensando que íbamos a tener más tiempo hasta la próxima reunión para poder realizar el diagrama, Sergio y Víctor nos comunicaron que ya habían subido una versión del diagrama que habíamos publicado y nos pareció correcto dejar la versión 1.0.1 porque ya estaba todo completo. A continuación se muestra el enlace en el que se encuentra.
-https://drive.google.com/drive/folders/1jBZaa7T_TAxk0jfg5jpiacgSO6ij_N_T
+Empezamos a diseñar el diagrama el mismo día que el de análisis. Tras una primera versión de lluvia de ideas que realizamos tanto Marta como Rosa, decimos que no disponíamos del material necesario de la asignatura ISO I, y por eso realizamos la versión 1.0.0 en la que sólo dejamos reflejado los acuerdos a los que habíamos llegado. Pensando que íbamos a tener más tiempo hasta la próxima reunión para poder realizar el diagrama, Sergio y Víctor nos comunicaron que ya habían subido una versión del diagrama que habíamos publicado y nos pareció correcto dejar la versión 1.0.1 porque ya estaba todo completo. A continuación se muestra el enlace en el que se encuentra.
 
 Este diagrama contiene tres carpetas diferenciadas en persistencia, presentación y dominio. En la carpeta Presentación podemos encontrar la interfaz de usuario correspondiente al jefe de sala, <<IU_Jefe_de_Sala>>. En el Dominio encontramos la clase mesa, que tiene una relación de asociacion con Cliente y Camarero, y, además vemos la clase Jede_de_Sala en la que podemos ver como mantiene una relación con su correspondiente gestor: <<gestor_Jefe_de_Sala>>. Finalmente, en la carpeta Persistencia podemos encontrar la base de datos en la que vamos a realizar todas las consultas que sean necesarias. 
+
+Todo queda reflejado en la siguiente carpeta de Google Drive: https://drive.google.com/drive/folders/1NIuLJekUaA79cEGdRUY3n834ypwL5NAg
 
 ***
 Como la parte de generar el código JAVA corresponde al equipo 1 (Sergio y Víctor) han decidido modificar el diagrama de clases porque les generaba inconsistencias en Eclipse. Al cambiarlo, todo ha ido correctamente!
