@@ -19,15 +19,15 @@ Empleadas:
 
 En esta iteración, hemos distinguido cinco requisitos indispensables para la elaboración del proyecto:
    
-   <<Cerrar pedido>> Para poder imprimir el ticket final, primero tenemos que cerrar el pedido.
+   Cerrar pedido. Para poder imprimir el ticket final, primero tenemos que cerrar el pedido.
 
-   <<Getión estado>> Debemos controlar el paso de un estado a otro cuando se finaliza el pedido y se paga la cuenta; y así, poder empezar a preparar la mesa para los siguientes clientes.
+   Getión estado. Debemos controlar el paso de un estado a otro cuando se finaliza el pedido y se paga la cuenta; y así, poder empezar a preparar la mesa para los siguientes clientes.
 
-   <<Imprimir cuenta>> Se pasará al cliente el ticket que contenga el total a pagar. 
+   Imprimir cuenta. Se pasará al cliente el ticket que contenga el total a pagar. 
 
-   <<Pagar la cuenta>> Existen dos formas diferentes con las que el cliente puede pagar en el restaurante, en efectivo o tarjeta. 
+   Pagar la cuenta. Existen dos formas diferentes con las que el cliente puede pagar en el restaurante, en efectivo o tarjeta. 
 
-   <<Montar la mesa>> Se recoge la mesa y se prepara para la siguiente reserva.
+   Montar la mesa. Se recoge la mesa y se prepara para la siguiente reserva.
 
 En el diagrama de casos de uso podemos ver que tenemos al actor <<camarero>> que se va a encargar de cerrar el pedido para poder imprimir la cuenta y va a terminar de montar la mesa. Por otro lado, tenemos el actor <<Clietes>> cuya única acción va a ser pagar la cuenta. Y, finalmente, tenemos el actor <<mesa>> quien va a ir cambiando de estado. 
 
