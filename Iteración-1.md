@@ -19,13 +19,13 @@ A continuación, vamos a explicar detalladamente las diferentes fases con todo l
 
 Analizando las especificaciones mostradas en campus virtual, hemos encontrado cuatro requisitos funcionales que deben estar en el diagrama. Estos son los siguientes: 
 
-   * Asignar mesa -> el jefe de sala debe asignar una mesa cuando un cliente avisa para realizar una reserva.
+      * Asignar mesa -> el jefe de sala debe asignar una mesa cuando un cliente avisa para realizar una reserva.
 
-   * Cancelación mesas -> cuando el cliente no va a poder asistir a la comida/cena que había reservado, lo comunica.
+      * Cancelación mesas -> cuando el cliente no va a poder asistir a la comida/cena que había reservado, lo comunica.
    
-   * Asignación camarero -> cuando un cliente realiza una reserva y se asigna una mesa, también se le asignará un camarero para que les tome nota y sirva la comanda. 
+      * Asignación camarero -> cuando un cliente realiza una reserva y se asigna una mesa, también se le asignará un camarero para que les tome nota y sirva la comanda. 
 
-   * Gestión estado mesas -> una mesa va a ir variando el estado en el que se encuentra, pasando de esta manera de reservada a ocupada, después pidiendo... 
+      * Gestión estado mesas -> una mesa va a ir variando el estado en el que se encuentra, pasando de esta manera de reservada a ocupada, después pidiendo... 
 
 Para poder entender los cambios de estados, se ha elaborado un diagrama de estados en el que se muestran todas las transiciones. 
 
