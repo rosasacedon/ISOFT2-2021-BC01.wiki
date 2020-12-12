@@ -1,5 +1,5 @@
 
-Empleadas: 
+* Trabajadoras
    **Marta Gallego Adán y**
    **Rosa María Sacedón Ortega.**
 
@@ -17,6 +17,8 @@ Se realizaron los diagramas de requisitos, casos de uso, análisis y diseño en 
 
 ## Diagrama de Requisitos y Casos de Uso
 
+* Diagrama de Requisitos
+
 Analizando las especificaciones mostradas en campus virtual, hemos encontrado cuatro requisitos funcionales que deben estar en el diagrama. Estos son los siguientes: 
 
    Asignar mesa -> el jefe de sala debe asignar una mesa cuando un cliente avisa para realizar una reserva.
@@ -28,6 +30,8 @@ Analizando las especificaciones mostradas en campus virtual, hemos encontrado cu
    Gestión estado mesas -> una mesa va a ir variando el estado en el que se encuentra, pasando de esta manera de reservada a ocupada, después pidiendo... 
 
 Para poder entender los cambios de estados, se ha elaborado un diagrama de estados en el que se muestran todas las transiciones. 
+
+* Diagrama de Casos de Uso
 
 Por otro lado, en el diagrama de casos de uso hemos declarado dos actores: Jefe de sala y Camarero. El jefe de sala va a tener un caso de uso que se denomina <<Asignar mesa>> y el cual tiene dos includes: uno a <<gestión estado mesas>> y otro a <<asignar camarero>>. Estos includes se han declarado porque para poder gestionar el estado en el que se cuentra una mesa y para poder asignar un camarero, primero se ha tenido que asignar una mesa para un cliente determinado.
 
