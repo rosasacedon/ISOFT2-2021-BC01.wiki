@@ -11,11 +11,29 @@ Esta iteración la empezamos a desarrollar el 5 de Noviembre y finalizó el 9 de
 
 Se realizó después de la cuarta reunión, el día 5 de Noviembre se analizó la iteración 3 y se realizó el diagrama de requisitos. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
 
+Analizando las especificaciones mostradas en campus virtual, hemos encontrado dos requisitos funcionales que aparecen en el diagrama. Estos son los siguientes:
+
+- Actualizar la base de datos de almacén.
+- Aprovisionar el almacén.
+
 Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/11aGExv3P1GRZF20Nlafsw92YzZ48MWDE/view?usp=sharing
 
 **Diagrama de Casos de Uso:**
 
 Se subió el día 6 de Noviembre el diagrama de Casos de Uso. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
+
+Hemos encontrado 3 actores funcionales que aparecen en el diagrama. Estos son los siguientes:
+
+- Almacén.
+- Cocina.
+- BBDD.
+
+Hemos encontrado 4 casos de uso que lo realiza el sistema que aparecen en el diagrama. Estos son los siguientes:
+
+- Actualizar almacén.
+- Lanzar alarma.
+- Actualizar bebida.
+- Actualizar ingredientes.
 
 Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/11aGExv3P1GRZF20Nlafsw92YzZ48MWDE/view?usp=sharing
 
@@ -27,6 +45,22 @@ Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/11a
 
 Se subió el día 7 de Noviembre el diagrama de Clases de Análisis. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
 
+Hemos encontrado 3 interfaces (boundary) que aparecen en el diagrama. Estas son las siguientes:
+
+- IU_Camarero_Barra.
+- IU_Cocina.
+- IU_Almacén.
+
+Hemos encontrado 2 controladores (control) que aparecen en el diagrama. Estos son los siguientes:
+
+- Controlador_actualizar_bebidas.
+- Controlador_actualizar_ingredientes.
+
+Hemos encontrado 2 bases de datos (entity) que aparecen en el diagrama. Estas son las siguientes:
+
+- Bebidas.
+- Ingredientes.
+
 Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/1Ck_OUH33OUBMTRzCgWNa1a0xulj22OTR/view?usp=sharing
 
 ## Fase de Diseño
@@ -36,6 +70,28 @@ Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/1Ck
 **Diagrama de Clases de Diseño:**
 
 Se realizó el día 8 de Noviembre con el diagrama de Clases de Diseño. Se subió para que todos los/as integrantes del grupo vieran nuestra solución. Solo hubo una única versión, ya que todos los integrantes vieron que nuestra solución era la correcta.
+
+Lo hemos divido en vista-modelo-controlador.
+
+Hemos encontrado 3 interfaces en el paquete de presentación que aparecen en el diagrama. Estas son las siguientes:
+
+- IU_Camarero_Barra.
+- IU_Cocina.
+- IU_Almacén.
+
+Hemos encontrado 7 clases en el paquete de dominio que aparecen en el diagrama. Estos son los siguientes:
+
+- Gestor_almacén.
+- Almacén.
+- Gestor_cocina.
+- Gestor_Camarero_Barra.
+- Camarero_Barra.
+- Cocina.
+- Cocinero.
+
+Hemos encontrado 1 base de datos en el paquete de persistencia que aparecen en el diagrama. Este es el siguiente:
+
+- AgenteBBDD.
 
 Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/1HfqJczimwhtCpdgDy_IBsz3_gj8W_VUc/view?usp=sharing
 
