@@ -1,0 +1,78 @@
+
+Empleadas: 
+   **Marta Gallego Adán y**
+   **Rosa María Sacedón Ortega.**
+
+En la iteración 1 hemos diseñado los diagramas que se han visto necesarios para poder desarrollar el proyecto.
+
+Los diagramas que se decidieron hacer fueron los siguientes:
+
+    Fase de requisitos: diagrama de requisitos.
+    Fase de análisis: diagrama de casos de uso y diagramas de análisis de la parte estática.
+    Fase de diseño: diagrama de clases.
+
+
+Esta iteración la empezamos a desarrollar el 2 de Noviembre, después de la tercera reunión y tras haber fijado una planificación. 
+Se realizaron los diagramas de requisitos, casos de uso, análisis y diseño en sus correspondientes fechas y se subieron al siguiente archivo de Google Drive: https://drive.google.com/drive/folders/1jaoXweEGtaZASkMAMtolTE1sAuriNibP
+
+## Diagrama de Requisitos y Casos de Uso
+
+Analizando las especificaciones mostradas en campus virtual, hemos encontrado cuatro requisitos funcionales que deben estar en el diagrama. Estos son los siguientes: 
+
+   Asignar mesa -> el jefe de sala debe asignar una mesa cuando un cliente avisa para realizar una reserva.
+
+   Cancelación mesas -> cuando el cliente no va a poder asistir a la comida/cena que había reservado, lo comunica.
+   
+   Asignación camarero -> cuando un cliente realiza una reserva y se asigna una mesa, también se le asignará un camarero para que les tome nota y sirva la comanda. 
+
+   Gestión estado mesas -> una mesa va a ir variando el estado en el que se encuentra, pasando de esta manera de reservada a ocupada, después pidiendo... 
+
+Para poder entender los cambios de estados, se ha elaborado un diagrama de estados en el que se muestran todas las transiciones. 
+
+Por otro lado, en el diagrama de casos de uso hemos declarado dos actores: Jefe de sala y Camarero. El jefe de sala va a tener un caso de uso que se denomina <<Asignar mesa>> y el cual tiene dos includes: uno a <<gestión estado mesas>> y otro a <<asignar camarero>>. Estos includes se han declarado porque para poder gestionar el estado en el que se cuentra una mesa y para poder asignar un camarero, primero se ha tenido que asignar una mesa para un cliente determinado.
+
+Enlace a los archivos vpp que se han realizado hasta llegar al resultado final. https://drive.google.com/drive/folders/1yiquaaDMgqjdK8xhhwPM2TVNgLLvNM4V
+
+Empezamos a desarrollar la primera versión después de la tercera reunión y manteniendo videollamadas entre nosotras para poder debatir y llegar a una solución más completa. Tras ver las modificaciones que realizaron Sergio y Víctor en la versión 1.0.1, nos dimos cuenta de los errores que habíamos comentido y los modificamos. Tras una tutoría que mantuvieron los miembros del equipo 1 (Sergio y Víctor) con Ismael, nos explicaron que todos los casos de uso deben de estar dentro de un sistema y, finalmente, quedó reflejado en el archivo vpp en el que se encuentran todos los diagramas unificados para poder generar el código. 
+ 
+Enlace al archivo Drive: https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM
+
+## Diagrama de análisis parte estática 
+
+Entre todos los miembros del grupo de acordó hacer la versión estática de los diagramas de análisis. Por ello, empezamos a revisar los diagramas que se habían diseñado en la asignatura Ingeniería del Software I, hicimos una primera versión en la que 
+
+Se elaboró después de la cuarta reunión por el cambio de planificación que tuvimos. Se refleja en el siguiente enlace https://drive.google.com/drive/folders/11vq6q46vrW2acIS9jOd-X3OtM-cRYRvi
+En el mismo día Sergio y Victor realizaron otra versión de nuestros diagramas y tras revisarlos, Marta y Rosa, decidimos quedarnos con esa nueva versión: https://drive.google.com/drive/folders/1NE_OYYtCZAZRoyfYRa6GddLJf7d8ZTZB 
+
+## Diagrama de clases 
+
+Empezamos a diseñar el diagrama el mismo día que el de análisis. Quedan reflejados los diseños en el siguiente enlace: https://drive.google.com/drive/folders/1uqfwx6-bN2BGMu6MjlCg8MUMRBDKvGC_ 
+
+Tras una primera versión de lluvia de ideas que realizamos tanto Marta como Rosa, decimos que no disponíamos del material necesario de la asignatura ISO I, y por eso realizamos la versión 1.0.0 en la que sólo dejamos reflejado los acuerdos a los que habíamos llegado. Pensando que íbamos a tener más tiempo hasta la próxima reunión para poder realizar el diagrama, Sergio y Víctor nos comunicaron que ya habían subido una versión del diagrama que habíamos publicado y nos pareció correcto dejar la versión 1.0.1 porque ya estaba todo completo. A continuación se muestra el enlace en el que se encuentra.
+https://drive.google.com/drive/folders/1jBZaa7T_TAxk0jfg5jpiacgSO6ij_N_T
+
+Este diagrama contiene tres carpetas diferenciadas en persistencia, presentación y dominio. En la carpeta Presentación podemos encontrar la interfaz de usuario correspondiente al jefe de sala, <<IU_Jefe_de_Sala>>. En el Dominio encontramos la clase mesa, que tiene una relación de asociacion con Cliente y Camarero, y, además vemos la clase Jede_de_Sala en la que podemos ver como mantiene una relación con su correspondiente gestor: <<gestor_Jefe_de_Sala>>. Finalmente, en la carpeta Persistencia podemos encontrar la base de datos en la que vamos a realizar todas las consultas que sean necesarias. 
+
+***
+Como la parte de generar el código JAVA corresponde al equipo 1 (Sergio y Víctor) han decidido modificar el diagrama de clases porque les generaba inconsistencias en Eclipse. Al cambiarlo, todo ha ido correctamente!
+Enlace: https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM
+
+Cambios realizados: En presentaciñón se han puesto bien los métodos ya que los paréntesis estaban mal. Al poner de que tipos eran los atributos, no se había puesto el espacio entre los ":" y, en el tipo, ahora se han añadido esos espacios. Por último, las carpetas que no se generaban y se han tenido que cambiar a package, por lo que ahora si se generan los paquetes.
+
+## Archivo .vpp con todos los diagramas definitivos de la iteración
+
+Tras la reunión del pasado 10 de Noviembre, se mostraron los diagramas a todos los integrantes del proyecto para que nos dieran su versión final y realizar un único archivo .vpp y desde el que poder generar código desde Visual Paradigm. 
+Enlace a la carpeta Drive:  https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM  
+
+## Implementación
+
+Empleados: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso.**
+
+El grupo de trabajo 1 en la reunión ordinaria del día 05/12 le comunicaron las clases y métodos que iban a implementar para que el grupo de trabajo 2 hiciera el testing correspondiente.
+Esta fase empezó el día 18/11 con la generación del código que genera el diagrama de clases de diseño del archivo .vpp y se subió al repositorio la primera versión del código generado por el módulo Maven. 
+Entre el día 18/11 y 27/11 seguimos trabajando con la versión 1.0.0 y el día 27/11 subimos al repositorio la versión 1.0.1 del código.
+Entre el día 27/11 y 4/12 seguimos trabajando con la versión 1.0.1 y el día 4/12 subimos al repositorio al versión 1.0.2 del código.
+
+## Testing
+
+Empleados: **Ana Díaz Muñoz y** **Guiomar Pareja de Diego.**
