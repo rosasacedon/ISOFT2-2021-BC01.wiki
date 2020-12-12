@@ -54,6 +54,7 @@ El grupo de trabajo 2 en la reunión ordinaria del día 05/12 le comunicaron las
 
 * Trabajadoras: **Rosa María Sacedón Ortega y** **Marta Gallego Adán**
 
+El grupo de trabajo 3 en la reunión ordinaria del día 13/12 empezaron a testear la implementación para el trabajo teórico 2 y para el laboratorio.
 
 
 
