@@ -1,23 +1,21 @@
+Estamos en la primera iteración que se desarrolló. Tras varias reuniones en las que ha habido un gran debate sobre los diagramas que deberíamos de elaborar para el desarrollo del proyecto, hemos llegado a un consenso por mayoría en el que los diagramas más necesarios y útiles para poder desarrollar el proyecto son los siguientes:
 
-* Trabajadoras
-   **Marta Gallego Adán y**
-   **Rosa María Sacedón Ortega.**
-
-En la iteración 1 hemos diseñado los diagramas que se han visto necesarios para poder desarrollar el proyecto.
-
-Los diagramas que se decidieron hacer fueron los siguientes:
-
-    Fase de requisitos: diagrama de requisitos.
-    Fase de análisis: diagrama de casos de uso y diagramas de análisis de la parte estática.
+    Fase de requisitos: diagrama de requisitos y diagrama de casos de uso .
+    Fase de análisis: diagramas de análisis de la parte estática.
     Fase de diseño: diagrama de clases.
 
 
-Esta iteración la empezamos a desarrollar el 2 de Noviembre, después de la tercera reunión y tras haber fijado una planificación. 
-Se realizaron los diagramas de requisitos, casos de uso, análisis y diseño en sus correspondientes fechas y se subieron al siguiente archivo de Google Drive: https://drive.google.com/drive/folders/1jaoXweEGtaZASkMAMtolTE1sAuriNibP
+Empezamos a desarrollar la iteración el 2 de Noviembre, después de la tercera reunión y tras haber fijado una planificación. Para ello, leímos detalladamente las especificaciones del proyecto y, a su vez, realizamos un análisis textual del que fuimos extrayendo las palabras clave para poder encontrar tanto los actores como todas las acciones que se realizan. 
+Todos los diagramas de requisitos, casos de uso, análisis y diseño se han podido desarrollar y mostrar a nuestros compañeros en las fechas establecidas en las reuniones. Éstos se subieron a un archivo de Google Drive en el que todos los demás equipos de trabajo (exactamente el equipo 1 y el 2) podrían subir las versiones que fueran necesarias para poder realizar un buen trabajo. El enlace a la carpeta donde se encuentra está iteración es el siguiente: https://drive.google.com/drive/folders/1jaoXweEGtaZASkMAMtolTE1sAuriNibP  
+En la carpeta Drive vamos a encontrar dos subcarpetas <<versiones>> y <<diagramas definitivos>>. La carpeta <<versiones>> fue creada con el fin de ir subiendo todos los diferentes cambios que se iban a ir realizando hasta la fecha de entrega. Sin embargo, en la carpeta <<diagramas definitivos>>, como bien indica su nombre, hemos añadido el arhivo vpp del que hemos generado el código en java que se necesitaba en la iteración 4. 
 
-## Diagrama de Requisitos y Casos de Uso
+A continuación, vamos a explicar detalladamente las diferentes fases con todo lo que se ha trabajado en ellas. 
 
-** Diagrama de Requisitos:**
+## Requisitos
+
+* Trabajadores: **Marta Gallego Adán y** **Rosa María Sacedón Ortega**
+
+**Diagrama de Requisitos:**
 
 Analizando las especificaciones mostradas en campus virtual, hemos encontrado cuatro requisitos funcionales que deben estar en el diagrama. Estos son los siguientes: 
 
@@ -31,7 +29,7 @@ Analizando las especificaciones mostradas en campus virtual, hemos encontrado cu
 
 Para poder entender los cambios de estados, se ha elaborado un diagrama de estados en el que se muestran todas las transiciones. 
 
-** Diagrama de Casos de Uso:**
+**Diagrama de Casos de Uso:**
 
 Por otro lado, en el diagrama de casos de uso hemos declarado dos actores: Jefe de sala y Camarero. El jefe de sala va a tener un caso de uso que se denomina <<Asignar mesa>> y el cual tiene dos includes: uno a <<gestión estado mesas>> y otro a <<asignar camarero>>. Estos includes se han declarado porque para poder gestionar el estado en el que se cuentra una mesa y para poder asignar un camarero, primero se ha tenido que asignar una mesa para un cliente determinado.
 
@@ -41,14 +39,22 @@ Empezamos a desarrollar la primera versión después de la tercera reunión y ma
  
 Enlace al archivo Drive: https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM
 
-## Diagrama de análisis parte estática 
+## Análisis 
+
+* Trabajadores: **Marta Gallego Adán y** **Rosa María Sacedón Ortega**
+
+**Diagrama de Análisis parte estática:**
 
 Entre todos los miembros del grupo de acordó hacer la versión estática de los diagramas de análisis. Por ello, empezamos a revisar los diagramas que se habían diseñado en la asignatura Ingeniería del Software I, hicimos una primera versión en la que 
 
 Se elaboró después de la cuarta reunión por el cambio de planificación que tuvimos. Se refleja en el siguiente enlace https://drive.google.com/drive/folders/11vq6q46vrW2acIS9jOd-X3OtM-cRYRvi
 En el mismo día Sergio y Victor realizaron otra versión de nuestros diagramas y tras revisarlos, Marta y Rosa, decidimos quedarnos con esa nueva versión: https://drive.google.com/drive/folders/1NE_OYYtCZAZRoyfYRa6GddLJf7d8ZTZB 
 
-## Diagrama de clases 
+## Diseño 
+
+* Trabajadores: **Marta Gallego Adán y** **Rosa María Sacedón Ortega**
+
+**Diagrama de Clases:**
 
 Empezamos a diseñar el diagrama el mismo día que el de análisis. Quedan reflejados los diseños en el siguiente enlace: https://drive.google.com/drive/folders/1uqfwx6-bN2BGMu6MjlCg8MUMRBDKvGC_ 
 
