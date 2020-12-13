@@ -17,7 +17,7 @@ Todos los diagramas quedan subidos a sus correspondientes carpetas de Google Dri
 
 Tras analizar el documento de campus virtual, sólo hemos encontrado un único requisito:
 
-    * realizar_estadísticas
+    _**realizar_estadísticas**_
 
 **Diagrama de Casos de Uso:**
 
