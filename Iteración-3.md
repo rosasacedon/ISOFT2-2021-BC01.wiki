@@ -117,7 +117,8 @@ El código está dividido en las 3 capas correspondientes a Presentación, Domin
 
 *En la capa de presentación nos encontramos con las 3 clases interfaces. Cada una de ellas tiene un método main que ejecuta los distintos métodos que se encuentran en los  gestores de la capa de dominio, según las funcionalidades necesarias para cada una de las interfaces.
 
-*En la capa de dominio nos encontramos con las clases correspondientes a los gestores y a las entidades. En el gestor de almacén nos encontramos 4 métodos, uno para dar una alerta si faltan bebidas, otro para dar alerta si faltan ingredientes, otro para reponer el almacén de ingredientes y uno último para reponer el almacén de bebidas. Todos los datos se encuentran registrados en las tablas llamadas 'ingredientes' y 'bebidas' de la base de datos.
+*En la capa de dominio nos encontramos con las clases correspondientes a los gestores y a las entidades. En el gestor de almacén nos encontramos 4 métodos, uno para dar una alerta si faltan bebidas, otro para dar alerta si faltan ingredientes, otro para reponer el almacén de ingredientes y uno último para reponer el almacén de bebidas. En el gestor del camarero de barra nos encontramos un método que resta una bebida al stock correspondiente a la misma cuando se sirve. En el gestor de la cocina nos encontramos un método que resta un ingrediente al stock del mismo cuando se utiliza para cocinar.
+Todos los datos se encuentran registrados en las tablas llamadas 'ingredientes' y 'bebidas' de la base de datos.
 
 *En la capa de persistencia nada más que nos encontramos con la conexión a la base de datos del proyecto.
 
