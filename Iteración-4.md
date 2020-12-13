@@ -49,7 +49,7 @@ Sólo hay una versión del diagrama de Casos de Uso porque cuando mostramos nues
 
 **Diagrama de Clases de Análisis de la parte estática:**
 
-Comenzamos a trabajar el día 15 de noviembre en esta disciplina y finalmente entregamos el diagrama el día 16 de noviembre.
+Comenzamos a trabajar el día 15 de noviembre en esta disciplina y finalmente entregamos el diagrama el día 16 de noviembre, cerrando con ello el issue correspondiente.
 
 
 
