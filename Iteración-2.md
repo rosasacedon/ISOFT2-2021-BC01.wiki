@@ -8,7 +8,7 @@ Los diagramas que se decidieron hacer al igual que en la iteración 1 son:
  * Fase de análisis: diagrama de casos de uso y diagramas de análisis de la parte estática.
  * Fase de diseño: diagrama de clases.
  
-Esta iteración la empezamos a desarrollar el 11 de noviembre, después de haber revisado la iteración 1, como hemos explicado antes.
+Esta iteración la empezamos a desarrollar el 8 de noviembre, después de haber revisado la iteración 1, como hemos explicado antes. Fue subida al drive del equipo el día 9 de noviembre y la documentación quedó reflejada un día después
 Los diagramas que se realizaron se subieron a Google Drive y se pueden encontrar en: https://drive.google.com/drive/u/0/folders/1DLR_Tx43WDoQLgcQpzCy_Fe4nBOUjq-3
 
 
