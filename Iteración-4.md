@@ -11,7 +11,7 @@ El trabajo queda dividido de la siguiente manera:
 
 Todos los diagramas quedan subidos a sus correspondientes carpetas de Google Drive antes del día 9 de Diciembre de 2020. 
 
-## Requisitos
+## Fase de Requisitos
 
 * Trabajadores: **Marta Gallego Adán y** **Rosa María Sacedón Ortega**
 
