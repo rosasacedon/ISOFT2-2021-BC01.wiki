@@ -25,6 +25,30 @@ No se especifica ningún actor para poder hacer las estadísticas, por lo que he
 
 Todo queda reflejado en la siguiente carpeta de Google Drive: https://drive.google.com/drive/folders/1hriNNyeagqjLGjtS4mGzPVuZpsQ1rCBO
 
+
+
+## Fase de Análisis
+
+* Trabajadores: **Ana Díaz Muñoz y** **Guiomar Pareja De Diego**
+
+**Diagrama de Clases de Análisis de la parte estática:**
+
+Esta disciplina sobre la iteración 5 se empezó a desarrollar el día 6 de diciembre, mismo día en el que se subió a Drive el trabajo.
+
+Nos resultó menos laborioso que los anteriores diagramas de análisis que habíamos realizado antes, puesto que nos encontramos con una única clase de control.
+
+La realización fue la siguiente:
+
+ * IU_Estadísticas: realiza la función de la clase interfaz.
+
+ * Controlador_estadísticas: realiza la función de la clase de control.
+
+ * BBDD: realiza la función de la clase entidad.
+
+Podemos encontrar el diagrama a través del siguiente enlace:
+https://drive.google.com/file/d/1PuRlVq08RXgVt0vgb4PnDpKBk9fk0Keo/view?usp=sharing
+
+
 ## Fase de Diseño
 
 * Trabajadores: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso**
