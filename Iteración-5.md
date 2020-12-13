@@ -33,7 +33,7 @@ Todo queda reflejado en la siguiente carpeta de Google Drive: https://drive.goog
 
 **Diagrama de Clases de Análisis de la parte estática:**
 
-Esta disciplina sobre la iteración 5 se empezó a desarrollar el día 6 de diciembre, mismo día en el que se subió a Drive el trabajo.
+Esta disciplina sobre la iteración 5 se empezó a desarrollar el día 6 de diciembre, mismo día en el que el trabajo realizado se subió al Drive .
 
 Nos resultó menos laborioso que los anteriores diagramas de análisis que habíamos realizado antes, puesto que nos encontramos con una única clase de control.
 
