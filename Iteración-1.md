@@ -43,10 +43,47 @@ Todo queda reflejado en el siguiente enlace al archivo Drive: https://drive.goog
 
 **Diagrama de Análisis parte estática:**
 
-Entre todos los miembros del grupo de acordó hacer la versión estática de los diagramas de análisis. Por ello, empezamos a revisar los diagramas que se habían diseñado en la asignatura Ingeniería del Software I, hicimos una primera versión en la que 
+Empezamos a trabajar en la elaboración del diagrama justo despues de la cuarta reunión, ya que habíamos cambiado la planificación que teníamos. Entre todos los miembros del grupo se acordó hacer la versión estática de los diagramas de análisis. Por ello, empezamos a revisar los diagramas que se habían diseñado en la asignatura Ingeniería del Software I y diseñamos una primera versión en la que aparecen:
 
-Se elaboró después de la cuarta reunión por el cambio de planificación que tuvimos. Se refleja en el siguiente enlace https://drive.google.com/drive/folders/11vq6q46vrW2acIS9jOd-X3OtM-cRYRvi
-En el mismo día Sergio y Victor realizaron otra versión de nuestros diagramas y tras revisarlos, Marta y Rosa, decidimos quedarnos con esa nueva versión: https://drive.google.com/drive/folders/1NE_OYYtCZAZRoyfYRa6GddLJf7d8ZTZB 
+_**Entity**_
+
+Cliente 
+Jefe de sala
+Dispositivo Hardware
+
+_**Control**_
+
+Asignar mesa
+Asignar camarero
+Gestionar estados mesa
+Gestionar estado mesas
+
+_**Boundary**_
+
+Reservar mesa
+
+_**Especificaciones**_
+
+1 cliente reserva una mesa. Cuando se hace una reserva, se asigna una mesa al cliente y, después se asigna un camarero a esa mesa. 
+
+El jefe de sala va a ser quien actualice el estado de la mesa a reservada cuando en un inicio estaba la mesa disponible y se ha asignado a un cliente.
+
+Cuando subimos este diagrama, los miembros del equipo 1 solicitaron una reunión extra a los miembros del equipo 3 y realizamos unos cambios que vimos oportunos en el diagrama, generando así la versión 1.0.1. En esta nueva versión aparecen los siguientes cambios.
+
+1. Añadimos la interfaz de usuario del jefe de sala con el siguiente nombre y stereotype. Esta clase se relaciona directamente con todas las clases de control mencionadas en el siguiente punto. 
+
+   IU_JefeSala | Boundary
+
+2. Se asignaron sólo tres clases tipo control con los siguientes nombres.
+
+   control_asignar_mesa
+   control_gestión_estado_mesa
+   control_gestión_asignar_camarero
+
+3. Finalmente, la base de datos la asignamos como un entity al que llegan todas las clases de control. 
+
+Todo queda reflejado en la siguiente carpeta de Google Drive. https://drive.google.com/drive/folders/1Q9n-sf1YoDREKbAg_A4S0UaVcPIpJbNQ 
+Esta sería la versión definitiva del diagrama de análisis. 
 
 ## Diseño 
 
