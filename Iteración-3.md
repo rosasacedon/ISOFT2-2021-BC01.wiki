@@ -97,6 +97,11 @@ Todo queda reflejado en el siguiente enlace: https://drive.google.com/file/d/1Hf
 
 El día 9 de Noviembre se cerraron los 3 issues, entregándose dentro del plazo establecido, aunque antes de fecha.
 
+
+CAMBIOS REALIZADOS A DÍA 13 DE DICIEMBRE:
+
+- Se ha añadido en la clase 'Gestor_almacén' el método 'Lanzar_alarma_bebidas' y se ha modificado el método que ya existía con anterioridad llamado 'lanzar_alarma' por 'lanzar_alarma_ingredientes'. Este cambio se ha realizado puesto que a la hora de realizar la implemenación de esta iteración, hemos decidido trabajarla basándonos en dos tablas totalmente distintas, una llamada 'ingredientes' y otra llamada 'bebidas', las cuales se encuentran en la base de datos. De esta forma resulta más cómodo acceder a las distintas tablas según la funcionalidad que se quiera efectuar.
+
 ## Fase de Implementación
 
 * Trabajadoras: **Ana Díaz Muñoz y** **Guiomar Pareja de Diego**
