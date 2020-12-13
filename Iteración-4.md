@@ -41,6 +41,18 @@ Enlace -> https://drive.google.com/drive/folders/1BY3QDl-Dlx0G-SsDcEimMJF27IYvsF
 
 Sólo hay una versión del diagrama de Casos de Uso porque cuando mostramos nuestro diagrama a los demás miembros del equipo, nos dieron su visto bueno.
 
+
+
+## Fase de Análisis
+
+* Trabajadores: **Ana Díaz Muñoz y** **Guiomar Pareja de Diego**
+
+**Diagrama de Clases de Análisis de la parte estática:**
+
+
+
+
+
 ## Fase de Diseño
 
 * Trabajadores: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso**
