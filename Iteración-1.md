@@ -31,7 +31,7 @@ Para poder entender los cambios de estados, se ha elaborado un diagrama de estad
 
 **Diagrama de Casos de Uso:**
 
-En el diagrama de casos de uso hemos declarado dos actores: _**Jefe de sala**_ y _**Camarero**_. El jefe de sala va a tener un caso de uso que se denomina **_<<Asignar mesa>>_** y el cual tiene dos _includes_: uno a **_<<gestión estado mesas>> _**y otro a **_<<asignar camarero>>_**. Estos _includes _se han declarado porque para poder gestionar el estado en el que se cuentra una mesa y para poder asignar un camarero, primero se ha tenido que asignar una mesa para un cliente determinado.
+En el diagrama de casos de uso hemos declarado dos actores: _**Jefe de sala**_ y _**Camarero**_. El jefe de sala va a tener un caso de uso que se denomina **_<<Asignar mesa>>_** y el cual tiene dos includes: uno a **_<<getión estado mesas>>_** y otro a **_<<asignar camarero>>_**. Estos includes se han declarado porque para poder gestionar el estado en el que se cuentra una mesa y para poder asignar un camarero, primero se ha tenido que asignar una mesa para un cliente determinado.
 
 Empezamos a desarrollar la primera versión después de la tercera reunión y manteniendo videollamadas entre nosotras para poder debatir y llegar a una solución más completa. Tras ver las modificaciones que realizaron Sergio y Víctor en la versión 1.0.1, nos dimos cuenta de los errores que habíamos comentido y los modificamos. Tras una tutoría que mantuvieron los miembros del equipo 1 (Sergio y Víctor) con Ismael, nos explicaron que todos los casos de uso deben de estar dentro de un sistema y, finalmente, quedó reflejado en el archivo vpp en el que se encuentran todos los diagramas unificados para poder generar el código. 
  
@@ -70,17 +70,17 @@ El jefe de sala va a ser quien actualice el estado de la mesa a reservada cuando
 
 Cuando subimos este diagrama, los miembros del equipo 1 solicitaron una reunión extra a los miembros del equipo 3 y realizamos unos cambios que vimos oportunos en el diagrama, generando así la versión 1.0.1. En esta nueva versión aparecen los siguientes cambios.
 
-1. Añadimos la **interfaz **de **usuario **del jefe de sala con el siguiente nombre y _stereotype_. Esta clase se relaciona directamente con todas las clases de _control _mencionadas en el siguiente punto. 
+1. Añadimos la interfaz de usuario del jefe de sala con el siguiente nombre y stereotype. Esta clase se relaciona directamente con todas las clases de control mencionadas en el siguiente punto. 
 
-   IU_JefeSala | _Boundary_
+   IU_JefeSala | Boundary
 
-2. Se asignaron sólo tres clases tipo _control _con los siguientes nombres.
+2. Se asignaron sólo tres clases tipo control con los siguientes nombres.
 
    control_asignar_mesa
    control_gestión_estado_mesa
    control_gestión_asignar_camarero
 
-3. Finalmente, la **base **de **datos **la asignamos como un _entity _al que llegan todas las clases de _control_. 
+3. Finalmente, la base de datos la asignamos como un entity al que llegan todas las clases de control. 
 
 Todo queda reflejado en la siguiente carpeta de Google Drive. https://drive.google.com/drive/folders/1Q9n-sf1YoDREKbAg_A4S0UaVcPIpJbNQ 
 Esta sería la versión definitiva del diagrama de análisis. 
@@ -93,7 +93,7 @@ Esta sería la versión definitiva del diagrama de análisis.
 
 Empezamos a diseñar el diagrama el mismo día que el de análisis. Tras una primera versión de lluvia de ideas que realizamos tanto Marta como Rosa, decimos que no disponíamos del material necesario de la asignatura ISO I, y por eso realizamos la versión 1.0.0 en la que sólo dejamos reflejado los acuerdos a los que habíamos llegado. Pensando que íbamos a tener más tiempo hasta la próxima reunión para poder realizar el diagrama, Sergio y Víctor nos comunicaron que ya habían subido una versión del diagrama que habíamos publicado y nos pareció correcto dejar la versión 1.0.1 porque ya estaba todo completo. A continuación se muestra el enlace en el que se encuentra.
 
-Este diagrama contiene tres carpetas diferenciadas en persistencia, presentación y dominio. En la carpeta Presentación podemos encontrar la interfaz de usuario correspondiente al jefe de sala, <<IU_Jefe_de_Sala>>. En el Dominio encontramos la clase mesa, que tiene una relación de asociacion con Cliente y Camarero, y, además vemos la clase Jede_de_Sala en la que podemos ver como mantiene una relación con su correspondiente gestor: <<gestor_Jefe_de_Sala>>. Finalmente, en la carpeta Persistencia podemos encontrar la base de datos en la que vamos a realizar todas las consultas que sean necesarias. 
+Este diagrama contiene tres carpetas diferenciadas en persistencia, presentación y dominio. En la carpeta Presentación podemos encontrar la interfaz de usuario correspondiente al jefe de sala, **_<<IU_Jefe_de_Sala>>_**. En el Dominio encontramos la clase mesa, que tiene una relación de asociacion con Cliente y Camarero, y, además vemos la clase Jede_de_Sala en la que podemos ver como mantiene una relación con su correspondiente gestor: **_<<gestor_Jefe_de_Sala>>_**. Finalmente, en la carpeta Persistencia podemos encontrar la base de datos en la que vamos a realizar todas las consultas que sean necesarias. 
 
 Todo queda reflejado en la siguiente carpeta de Google Drive: https://drive.google.com/drive/folders/1NIuLJekUaA79cEGdRUY3n834ypwL5NAg
 
