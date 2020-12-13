@@ -19,19 +19,19 @@ A continuación, vamos a explicar detalladamente las diferentes fases con todo l
 
 Analizando las especificaciones mostradas en campus virtual, hemos encontrado cuatro requisitos funcionales que deben estar en el diagrama. Estos son los siguientes: 
 
-      * Asignar mesa -> el jefe de sala debe asignar una mesa cuando un cliente avisa para realizar una reserva.
+      * _**Asignar mesa**_ -> el jefe de sala debe asignar una mesa cuando un cliente avisa para realizar una reserva.
 
-      * Cancelación mesas -> cuando el cliente no va a poder asistir a la comida/cena que había reservado, lo comunica.
+      * _**Cancelación mesas**_ -> cuando el cliente no va a poder asistir a la comida/cena que había reservado, lo comunica.
    
-      * Asignación camarero -> cuando un cliente realiza una reserva y se asigna una mesa, también se le asignará un camarero para que les tome nota y sirva la comanda. 
+      * **_Asignación camarero_** -> cuando un cliente realiza una reserva y se asigna una mesa, también se le asignará un camarero para que les tome nota y sirva la comanda. 
 
-      * Gestión estado mesas -> una mesa va a ir variando el estado en el que se encuentra, pasando de esta manera de reservada a ocupada, después pidiendo... 
+      * _**Gestión estado mesas**_ -> una mesa va a ir variando el estado en el que se encuentra, pasando de esta manera de reservada a ocupada, después pidiendo... 
 
 Para poder entender los cambios de estados, se ha elaborado un diagrama de estados en el que se muestran todas las transiciones. 
 
 **Diagrama de Casos de Uso:**
 
-Por otro lado, en el diagrama de casos de uso hemos declarado dos actores: Jefe de sala y Camarero. El jefe de sala va a tener un caso de uso que se denomina <<Asignar mesa>> y el cual tiene dos includes: uno a <<gestión estado mesas>> y otro a <<asignar camarero>>. Estos includes se han declarado porque para poder gestionar el estado en el que se cuentra una mesa y para poder asignar un camarero, primero se ha tenido que asignar una mesa para un cliente determinado.
+En el diagrama de casos de uso hemos declarado dos actores: _**Jefe de sala**_ y _**Camarero**_. El jefe de sala va a tener un caso de uso que se denomina **_<<Asignar mesa>>_** y el cual tiene dos _includes_: uno a **_<<gestión estado mesas>> _**y otro a **_<<asignar camarero>>_**. Estos _includes _se han declarado porque para poder gestionar el estado en el que se cuentra una mesa y para poder asignar un camarero, primero se ha tenido que asignar una mesa para un cliente determinado.
 
 Empezamos a desarrollar la primera versión después de la tercera reunión y manteniendo videollamadas entre nosotras para poder debatir y llegar a una solución más completa. Tras ver las modificaciones que realizaron Sergio y Víctor en la versión 1.0.1, nos dimos cuenta de los errores que habíamos comentido y los modificamos. Tras una tutoría que mantuvieron los miembros del equipo 1 (Sergio y Víctor) con Ismael, nos explicaron que todos los casos de uso deben de estar dentro de un sistema y, finalmente, quedó reflejado en el archivo vpp en el que se encuentran todos los diagramas unificados para poder generar el código. 
  
@@ -43,7 +43,7 @@ Todo queda reflejado en el siguiente enlace al archivo Drive: https://drive.goog
 
 **Diagrama de Análisis parte estática:**
 
-Empezamos a trabajar en la elaboración del diagrama justo despues de la cuarta reunión, ya que habíamos cambiado la planificación que teníamos. Entre todos los miembros del grupo se acordó hacer la versión estática de los diagramas de análisis. Por ello, empezamos a revisar los diagramas que se habían diseñado en la asignatura Ingeniería del Software I y diseñamos una primera versión en la que aparecen:
+Empezamos a trabajar en la elaboración del diagrama justo después de la cuarta reunión, ya que habíamos cambiado la planificación que teníamos. Entre todos los miembros del grupo se acordó hacer la versión estática de los diagramas de análisis. Por ello, empezamos a revisar los diagramas que se habían diseñado en la asignatura Ingeniería del Software I y diseñamos una primera versión en la que aparecen:
 
 _**Entity**_
 
@@ -70,17 +70,17 @@ El jefe de sala va a ser quien actualice el estado de la mesa a reservada cuando
 
 Cuando subimos este diagrama, los miembros del equipo 1 solicitaron una reunión extra a los miembros del equipo 3 y realizamos unos cambios que vimos oportunos en el diagrama, generando así la versión 1.0.1. En esta nueva versión aparecen los siguientes cambios.
 
-1. Añadimos la interfaz de usuario del jefe de sala con el siguiente nombre y stereotype. Esta clase se relaciona directamente con todas las clases de control mencionadas en el siguiente punto. 
+1. Añadimos la **interfaz **de **usuario **del jefe de sala con el siguiente nombre y _stereotype_. Esta clase se relaciona directamente con todas las clases de _control _mencionadas en el siguiente punto. 
 
-   IU_JefeSala | Boundary
+   IU_JefeSala | _Boundary_
 
-2. Se asignaron sólo tres clases tipo control con los siguientes nombres.
+2. Se asignaron sólo tres clases tipo _control _con los siguientes nombres.
 
    control_asignar_mesa
    control_gestión_estado_mesa
    control_gestión_asignar_camarero
 
-3. Finalmente, la base de datos la asignamos como un entity al que llegan todas las clases de control. 
+3. Finalmente, la **base **de **datos **la asignamos como un _entity _al que llegan todas las clases de _control_. 
 
 Todo queda reflejado en la siguiente carpeta de Google Drive. https://drive.google.com/drive/folders/1Q9n-sf1YoDREKbAg_A4S0UaVcPIpJbNQ 
 Esta sería la versión definitiva del diagrama de análisis. 
