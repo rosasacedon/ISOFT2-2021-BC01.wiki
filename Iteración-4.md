@@ -51,6 +51,16 @@ Sólo hay una versión del diagrama de Casos de Uso porque cuando mostramos nues
 
 Comenzamos a trabajar el día 15 de noviembre en esta disciplina y finalmente entregamos el diagrama el día 16 de noviembre, cerrando con ello el issue correspondiente.
 
+La realización fue la siguiente:
+
+*IU_Camarero e IU_Cliente: realizan las funciones de las clases interfaces.
+
+*Marcar_mesa_libre, Confirmar_pago, Imprimir_cuenta, Solicitar_cuenta, Marcar_mesa_preparando, Cerrar_pedido, Marcar_mesa_esperando_cuenta: realizan las funciones de las clases de control.
+
+*Mesa y Cuenta: realizan las funciones de las clases entidades.
+
+Podemos encontrar el diagrama de clases de análisis de la parte estática en el siguiente enlace:
+https://drive.google.com/file/d/1N-cbtj8-RB-YTphLjRlC4qn43qaqLb4S/view?usp=sharing
 
 
 
