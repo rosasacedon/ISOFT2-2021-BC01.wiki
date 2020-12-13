@@ -46,4 +46,4 @@ https://docs.google.com/document/d/1Xwz0Aofp7DW_3LNXl7qK38cFjBdA9PKZ/edit
 
 # Planificación y calendario 
 
-Enlace -> https://drive.google.com/drive/folders/1ME8kOtwPyuEkiQFCzVILLHzohJ9MlFjl
+https://drive.google.com/drive/folders/1ME8kOtwPyuEkiQFCzVILLHzohJ9MlFjl
