@@ -9,15 +9,21 @@ El trabajo queda dividido de la siguiente manera:
 
 Todos los diagramas quedan subidos a sus correspondientes carpetas de Google Drive antes del día 9 de Diciembre de 2020. 
 
-## Diagrama de Requisitos y de Casos de Uso
+## Fase de Requisitos
 
-Empleadas: 
-   **Marta Gallego Adán y**
-   **Rosa María Sacedón Ortega.**
+* Trabajadores: **Marta Gallego Adán y** **Rosa María Sacedón Ortega**
 
-Sólo hay un único requisito: realizar_estadisticas. Este requisito se encargará de hacerlo el administrador, otro empleado más de nuestra cadena de gestión de restaurantes. Y, en el diagrama de Casos de Uso, sólo hemos reflejado un actor (<administrador>) y tiene un único caso de uso (<realizar_estadisticas>). 
+**Diagrama de Requisitos:**
 
-Enlace -> https://drive.google.com/drive/folders/1hriNNyeagqjLGjtS4mGzPVuZpsQ1rCBO
+Tras analizar el documento de campus virtual, sólo hemos encontrado un único requisito:
+
+    * realizar_estadísticas
+
+**Diagrama de Casos de Uso:**
+
+No se especifica ningún actor para poder hacer las estadísticas, por lo que hemos asignado un _**ADMINISTRADOR**_ como otro empleado más de nuestra cadena de gestión de restaurantes. Este administrador tiene asignado el único caso de uso que existe en esta parte del proyecto:  _**<<realizar_estadísticas>>**_. 
+
+Todo queda reflejado en la siguiente carpeta de Google Drive: https://drive.google.com/drive/folders/1hriNNyeagqjLGjtS4mGzPVuZpsQ1rCBO
 
 ## Fase de Diseño
 
