@@ -106,8 +106,11 @@ CAMBIOS REALIZADOS A DÍA 13 DE DICIEMBRE:
 
 * Trabajadoras: **Ana Díaz Muñoz y** **Guiomar Pareja de Diego**
 
-El grupo de trabajo 2 en la reunión ordinaria del día 05/12 le comunicaron las clases y métodos que iban a implementar para que el grupo de trabajo 3 hiciera el testing correspondiente.
+Esta disciplina comenzó con la generación del código a través del diagrama de clases de diseño en Visual Paradigm que fue realizado por el equipo de trabajo 1. Esto se realizó el 27 de noviembre, día en el cual se subió el código generado a git.
 
+El día 5 de Diciembre, se deja reflejado en el acta correspondiente a la reunión que comenzábamos con la implementación de esta iteración, la cual se entregó el día 13 de diciembre.
+
+El código está dividido en las 3 capas correspondientes a Presentación, Dominio y Persistencia.
 
 
 
