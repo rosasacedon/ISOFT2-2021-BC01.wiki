@@ -76,8 +76,8 @@ Cuando subimos este diagrama, los miembros del equipo 1 solicitaron una reunión
 
 2. Se asignaron sólo tres clases tipo control con los siguientes nombres.
 
-   **_control_asignar_mesa_**
-   **_control_gestión_estado_mesa_**
+   **_control_asignar_mesa_** |
+   **_control_gestión_estado_mesa_** |
    **_control_gestión_asignar_camarero_**
 
 3. Finalmente, la base de datos la asignamos como un entity al que llegan todas las clases de control. 
