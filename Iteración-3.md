@@ -102,15 +102,24 @@ CAMBIOS REALIZADOS A DÍA 13 DE DICIEMBRE:
 
 - Se ha añadido en la clase 'Gestor_almacén' el método 'Lanzar_alarma_bebidas' y se ha modificado el método que ya existía con anterioridad llamado 'lanzar_alarma' por 'lanzar_alarma_ingredientes'. Este cambio se ha realizado puesto que a la hora de realizar la implemenación de esta iteración, hemos decidido trabajarla basándonos en dos tablas totalmente distintas, una llamada 'ingredientes' y otra llamada 'bebidas', las cuales se encuentran en la base de datos. De esta forma resulta más cómodo acceder a las distintas tablas según la funcionalidad que se quiera efectuar.
 
+
+
+
 ## Fase de Implementación
 
 * Trabajadoras: **Ana Díaz Muñoz y** **Guiomar Pareja de Diego**
 
 Esta disciplina comenzó con la generación del código a través del diagrama de clases de diseño en Visual Paradigm que fue realizado por el equipo de trabajo 1. Esto se realizó el 27 de noviembre, día en el cual se subió el código generado a git.
 
-El día 5 de Diciembre, se deja reflejado en el acta correspondiente a la reunión que comenzábamos con la implementación de esta iteración, la cual se entregó el día 13 de diciembre.
+El día 5 de Diciembre, se deja reflejado en el acta correspondiente a la reunión que comenzábamos con la implementación de esta iteración, la cual se entregó el día 13 de diciembre, a corde con la fecha prevista.
 
 El código está dividido en las 3 capas correspondientes a Presentación, Dominio y Persistencia.
+
+*En la capa de presentación nos encontramos con las 3 clases interfaces. Cada una de ellas tiene un método main que ejecuta los distintos métodos que se encuentran en los  gestores de la capa de dominio, según las funcionalidades necesarias para cada una de las interfaces.
+
+*En la capa de dominio nos encontramos con las clases correspondientes a los gestores y a las entidades. En el gestor de almacén nos encontramos 4 métodos, uno para dar una alerta si faltan bebidas, otro para dar alerta si faltan ingredientes, otro para reponer el almacén de ingredientes y uno último para reponer el almacén de bebidas. Todos los datos se encuentran registrados en las tablas llamadas 'ingredientes' y 'bebidas' de la base de datos.
+
+*En la capa de persistencia nada más que nos encontramos con la conexión a la base de datos del proyecto.
 
 
 
