@@ -11,27 +11,35 @@ El trabajo queda dividido de la siguiente manera:
 
 Todos los diagramas quedan subidos a sus correspondientes carpetas de Google Drive antes del día 9 de Diciembre de 2020. 
 
-## Diagrama de Requisitos y de Casos de Uso
+## Requisitos
 
-Empleadas: 
-   **Marta Gallego Adán y**
-   **Rosa María Sacedón Ortega.**
+* Trabajadores: **Marta Gallego Adán y** **Rosa María Sacedón Ortega**
 
-En esta iteración, hemos distinguido cinco requisitos indispensables para la elaboración del proyecto:
+**Diagrama de Requisitos:**
+
+Empezamos a trabajar el 14 de noviembre, justo después de la quinta reunión semanal. Para poder desarrollar el diagrama de requisitos, hemos leído detalladamente el documento publicado en campus virtual y, de esta forma, distinguimos cinco requisitos funcionales. 
    
-   Cerrar pedido -> Para poder imprimir el ticket final, primero tenemos que cerrar el pedido.
+   * Cerrar pedido. Para poder imprimir el ticket final, primero tenemos que cerrar el pedido.
 
-   Getión estado -> Debemos controlar el paso de un estado a otro cuando se finaliza el pedido y se paga la cuenta; y así, poder empezar a preparar la mesa para los siguientes clientes.
+   * Getión estado. Debemos controlar el paso de un estado a otro cuando se finaliza el pedido y se paga la cuenta; y así, poder empezar a preparar la mesa para los siguientes clientes.
 
-   Imprimir cuenta -> Se pasará al cliente el ticket que contenga el total a pagar. 
+   * Imprimir cuenta. Se pasará al cliente el ticket que contenga el total a pagar. 
 
-   Pagar la cuenta -> Existen dos formas diferentes con las que el cliente puede pagar en el restaurante, en efectivo o tarjeta. 
+   * Pagar la cuenta. Existen dos formas diferentes con las que el cliente puede pagar en el restaurante, en efectivo o tarjeta. 
 
-   Montar la mesa -> Se recoge la mesa y se prepara para la siguiente reserva.
+   * Montar la mesa. Se recoge la mesa y se prepara para la siguiente reserva.
 
-En el diagrama de casos de uso podemos ver que tenemos al actor <<camarero>> que se va a encargar de cerrar el pedido para poder imprimir la cuenta y va a terminar de montar la mesa. Por otro lado, tenemos el actor <<Clietes>> cuya única acción va a ser pagar la cuenta. Y, finalmente, tenemos el actor <<mesa>> quien va a ir cambiando de estado. 
+Cuando mostramos la solución a los compañeros les pareció que estaba todo correcto y por eso sólo hay una única versión del .vpp.
+
+**Diagrama de Casos de Uso:**
+
+Empezamos a trabajar justo al instante de acabar con el diagrama de Requisitos. Decidimos hacer estos dos diagramas el mismo día aunque nos llevase más tiempo, pero durante esa semana de entrega teníamos exámenes de otras asignaturas y más trabajos a entregar. 
+
+Hemos diferenciado al actor <<camarero>> que se va a encargar de cerrar el pedido para poder imprimir la cuenta y va a terminar de montar la mesa. Por otro lado, tenemos el actor <<Clietes>> cuya única acción va a ser pagar la cuenta. Y, finalmente, tenemos el actor <<mesa>> quien va a ir cambiando de estado. 
 
 Enlace -> https://drive.google.com/drive/folders/1BY3QDl-Dlx0G-SsDcEimMJF27IYvsFY9 
+
+Sólo hay una versión del diagrama de Casos de Uso porque cuando mostramos nuestro diagrama a los demás miembros del equipo, nos dieron su visto bueno.
 
 ## Fase de Diseño
 
