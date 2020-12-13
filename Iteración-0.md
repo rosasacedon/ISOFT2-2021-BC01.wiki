@@ -1,21 +1,28 @@
 En esta iteración 0, diseñamos una planificación basándonos en los siguientes supuestos:
+
 1. Somos equipos multifuncionales y tenemos la misma disponibilidad.
+
 2. Lo primero que hemos establecido es la separación de los seis miembros del equipo en tres subequipos de trabajo:
+
     * Grupo r1: Sergio Cañadillas Pérez y Víctor Martín Alonso.
     * Grupo r2: Guiomar Pareja de Diego y Ana Díaz Muñoz.
     * Grupo r3: Marta Gallego Adán y Rosa María Sacedón Ortega.
+
 3. Cada equipo se encarga de 1 tarea.
+
 4. Cada grupo se encarga de revisar las fases de los otros grupos (sobre todo el grupo 1 y 3 se han encargado de revisar el trabajo de todos los grupos).
-5. La realización del proyecto ha ido seguido por una serie de reuniones que hemos podido realizar semanalmente los sábados sobre las 11:00 h, o bien a las 16:00 h.
+
+5. La realización del proyecto ha ido seguido por una serie de reuniones que hemos podido realizar semanalmente los sábados sobre las 11:00 h, o bien a las 16:00 h. Estas reuniones tenían como máximo una duración de hora y media. 
+
 6. Cada equipo de trabajo ha realizado los diagramas correspondientes a las iteraciones que se les han asignado en base a la planificación.
 
 La planificación resultante se encuentra en el anexo del acta de la tercera reunión: https://docs.google.com/document/d/1zHrHs9GWVtP4_BCzghsVHvo_IWBvPpyW/edit
 
-Decir que se tardó 3 reuniones debido a que al principio nos costo ver cual era la forma de hacer una planificación buena, gracias a una reunión realizada con el jefe que nos guió, en el anexo estaría la planificación versión 1.0.0.
+Decir que se tardaron tres reuniones ya que al principio nos costó ver cuál era la forma de hacer una buena planificación, pero gracias a una reunión realizada con el jefe nos supo guiar y conseguimos establecer una fija. En el anexo estaría la planificación versión 1.0.0.
 
 ***
 
-En esta carpeta en Google Drive podemos encontrar dos subcarpetas: una relacionada con la información de cada iteración, en la que se divide en 5 carpetas que contienen las disciplinas de cada iteración y otra relacionada con la planificación definitiva y el calendario, las reuniones ordinarias (los sábados); y otra con las reuniones extraordinarias que hemos mantenido en días puntuales durante la semana de trabajo. El enlace a dicha carpeta es: https://drive.google.com/drive/folders/1P2WM56tv45RzjlzzBI-uefWZc3jJzS9P
+En esta carpeta de Google Drive podemos encontrar dos subcarpetas: una relacionada con la información de cada iteración, en la que se divide en 5 carpetas que contienen las disciplinas de cada iteración y otra relacionada con la planificación definitiva y el calendario, las reuniones ordinarias (los sábados); y otra con las reuniones extraordinarias que hemos mantenido en días puntuales durante la semana de trabajo. El enlace a dicha carpeta es: https://drive.google.com/drive/folders/1P2WM56tv45RzjlzzBI-uefWZc3jJzS9P
 
 ***
 Debido a que veíamos que estábamos retrasados, vimos la posibilidad de modificar la planificación y repartir las horas de cada fase entre todos, con lo que en el anexo del acta de la siguiente reunión, cambiamos la planificación a la versión 1.0.1, que esta en el anexo del acta: https://docs.google.com/document/d/1IzP50gRgm0o9P4-oTUrvZlqfLWvvbR7O/edit 
