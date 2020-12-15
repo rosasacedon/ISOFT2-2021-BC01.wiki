@@ -43,6 +43,8 @@ https://docs.google.com/document/d/1j4pkD4unz6fK9taRdQoI3MS2kVxRKeL6/edit
 ### SEGUNDA. 16 de Noviembre de 2020
 https://docs.google.com/document/d/1Xwz0Aofp7DW_3LNXl7qK38cFjBdA9PKZ/edit 
 
+### TERCERA. 15 de Diciembre de 2020
+https://docs.google.com/document/d/1K4HWNU651Az_4iJSREGfTa32HlQKTnjCfEpN8AYor54/edit
 
 # Planificación y calendario 
 
