@@ -74,10 +74,10 @@ A partir del día 4, tuvimos otro gran parón hasta el día 9 de diciembre en el
 Entre el día 10 y el 13 de diciembre estuvimos generando los diferentes métodos, teniendo así disponible la versión 1.0.2. Esperamos a que el domingo 13 de diciembre todos los equipos de trabajo nos diesen el visto bueno, pero teníamos que introducir la consulta de los ingredientes para no generar dependencia con la implementación de la iteración 3. Por tanto, ese mismo día empezamos a trabajar en ello. En ese momento fue cuando Eclipse nos empezó a dar problemas y se lo comunicamos a nuestros compañeros y compañeras. El equipo 1 nos solicitó una llamada para ver cuál era el problema y estuvimos intentando solucinar el problema a lo largo del día 14. Finalmente, se pudo finalizar y esa misma noche se subió al repositorio generando de esta manera la versión 1.0.3. 
 
 Los métodos que hemos implementado son: 
-* anotarComanda(). Se encuentra en la clase Gestor_Camarero_Sala y, gracias a una serie de switch-case, se han podido ir estableciendo las peticiones del menú del día que el camarero anotará. 
-* RegistrarMesa(). Se encuentra en la clase Gestor_Camarero_Sala y, a través de unos System.out.println y la recogida de datos con los get() correspondientes, el camarero podrá registrar el id de la mesa y el número de comesales.
-* ConsultarIngredientes(). Método que hemos introducido en Gestor_Camarero_Sala para poder generar la consulta a la base de datos. 
-* MandarAvisoServir(). Se encuentra en la clase Gestor_Cocina y, gracias a una estrutura if-else, se imprimirá por pantalla el mensaje "El pedido está listo". 
+* _**anotarComanda()**_ Se encuentra en la clase Gestor_Camarero_Sala y, gracias a una serie de switch-case, se han podido ir estableciendo las peticiones del menú del día que el camarero anotará. 
+* _**RegistrarMesa()**_ Se encuentra en la clase Gestor_Camarero_Sala y, a través de unos System.out.println y la recogida de datos con los get() correspondientes, el camarero podrá registrar el id de la mesa y el número de comesales.
+* _**ConsultarIngredientes()**_ Método que hemos introducido en Gestor_Camarero_Sala para poder generar la consulta a la base de datos. 
+* _**MandarAvisoServir()**_ Se encuentra en la clase Gestor_Cocina y, gracias a una estrutura if-else, se imprimirá por pantalla el mensaje "El pedido está listo". 
 
 ## Testing
 
