@@ -1,4 +1,4 @@
-Aqui se van a ir subiendo los enlaces a las diferentes actas de los dias que nos hallamos reunido.
+Espacio reservado para realizar un seguimiento semanal y donde se pueden ver los vínculos a los archivos de Google Drive.
 
 # Reuniones Ordinarias 
 
