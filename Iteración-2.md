@@ -63,7 +63,21 @@ https://drive.google.com/drive/folders/1DLR_Tx43WDoQLgcQpzCy_Fe4nBOUjq-3
 
 ## Implementación
 
-Empleados: **Rosa María Sacedón Ortega** **Marta Gallego Adán.**
+## Implementación
+
+Empleados: **Rosa María Sacedón Ortega y** **Marta Gallego Adán.**
+
+El grupo de trabajo 3 nos reunimos con el equipo 1 para comunicarles los métodos que se iban a implementar y, de los cuales, ellos harían las correspondientes pruebas de testing.
+En esta fase empezamos a trabajar el día 27 de Noviembre en el que se generó el código desde el propio programa Visual Paradigm y lo subimos a nuestra rama del repositorio generando así la versión 1.0.0. 
+El viernes 4 de diciembre subimos el código generado por el diagrama de clases de diseño en un módulo maven la versión 1.0.1 del código. Lo subímos una semana más tarde debido a la gran carga de trabajo que teníamos las integrantes del equipo 3.
+A partir del día 4, tuvimos otro gran parón hasta el día 9 de diciembre en el que mantuvimos la reunión con los integrantes del equipo 1 mencionada anteriormente. 
+Entre el día 10 y el 13 de diciembre estuvimos generando los diferentes métodos, teniendo así disponible la versión 1.0.2. Esperamos a que el domingo 13 de diciembre todos los equipos de trabajo nos diesen el visto bueno, pero teníamos que introducir la consulta de los ingredientes para no generar dependencia con la implementación de la iteración 3. Por tanto, ese mismo día empezamos a trabajar en ello. En ese momento fue cuando Eclipse nos empezó a dar problemas y se lo comunicamos a nuestros compañeros y compañeras. El equipo 1 nos solicitó una llamada para ver cuál era el problema y estuvimos intentando solucinar el problema a lo largo del día 14. Finalmente, se pudo finalizar y esa misma noche se subió al repositorio generando de esta manera la versión 1.0.3. 
+
+Los métodos que hemos implementado son: 
+* anotarComanda(). Se encuentra en la clase Gestor_Camarero_Sala y, gracias a una serie de switch-case, se han podido ir estableciendo las peticiones del menú del día que el camarero anotará. 
+* RegistrarMesa(). Se encuentra en la clase Gestor_Camarero_Sala y, a través de unos System.out.println y la recogida de datos con los get() correspondientes, el camarero podrá registrar el id de la mesa y el número de comesales.
+* ConsultarIngredientes(). Método que hemos introducido en Gestor_Camarero_Sala para poder generar la consulta a la base de datos. 
+* MandarAvisoServir(). Se encuentra en la clase Gestor_Cocina y, gracias a una estrutura if-else, se imprimirá por pantalla el mensaje "El pedido está listo". 
 
 ## Testing
 
