@@ -1,5 +1,3 @@
-Iteracion 4
-
 [Todo el proyecto se junto en un único archivo .vpp. Más tarde terminamos de entender a lo que se refería Ismael y generamos, de manera separada los archivos .vpp correspondientes a cada una de las fases. Por ejemplo, para la fase de requisitos se ha generado un archivo vpp en el que se incluye el diagrama de requisitos y el diagrama de casos de uso.]
 
 El desarrollo de esta iteración se lleva a cabo gracias al trabajo de todos los empleados y empleadas. 
@@ -30,6 +28,7 @@ Empezamos a trabajar el 14 de noviembre, justo después de la quinta reunión se
    * Montar la mesa. Se recoge la mesa y se prepara para la siguiente reserva.
 
 Cuando mostramos la solución a los compañeros les pareció que estaba todo correcto y por eso sólo hay una única versión del .vpp.
+Toda queda reflejado en la siguiente carpeta de Google Drive: https://drive.google.com/drive/folders/1BY3QDl-Dlx0G-SsDcEimMJF27IYvsFY9
 
 **Diagrama de Casos de Uso:**
 
@@ -37,11 +36,9 @@ Empezamos a trabajar justo al instante de acabar con el diagrama de Requisitos. 
 
 Hemos diferenciado al actor <<camarero>> que se va a encargar de cerrar el pedido para poder imprimir la cuenta y va a terminar de montar la mesa. Por otro lado, tenemos el actor <<Clietes>> cuya única acción va a ser pagar la cuenta. Y, finalmente, tenemos el actor <<mesa>> quien va a ir cambiando de estado. 
 
-Enlace -> https://drive.google.com/drive/folders/1BY3QDl-Dlx0G-SsDcEimMJF27IYvsFY9 
+Enlace: https://drive.google.com/drive/folders/1BY3QDl-Dlx0G-SsDcEimMJF27IYvsFY9 
 
 Sólo hay una versión del diagrama de Casos de Uso porque cuando mostramos nuestro diagrama a los demás miembros del equipo, nos dieron su visto bueno.
-
-
 
 ## Fase de Análisis
 
@@ -59,12 +56,7 @@ La realización fue la siguiente:
 
 *Mesa y Cuenta: realizan las funciones de las clases entidades.
 
-Podemos encontrar el diagrama de clases de análisis de la parte estática en el siguiente enlace:
-https://drive.google.com/file/d/1N-cbtj8-RB-YTphLjRlC4qn43qaqLb4S/view?usp=sharing
-
-
-
-
+Podemos encontrar el diagrama de clases de análisis de la parte estática en el siguiente enlace: https://drive.google.com/drive/folders/19V458oNixTNuUPq_RToXeiMognWSZIjQ
 
 ## Fase de Diseño
 
@@ -92,7 +84,7 @@ Hemos encontrado 1 base de datos en el paquete de persistencia que aparecen en e
 
 - AgenteBBDD.
 
-Todo queda reflejado en el siguiente enlace: https://drive.google.com/drive/u/0/folders/1FtJcul31dMVZo-ksnzs0IhXmpU5sQEON
+Todo queda reflejado en el siguiente enlace: https://drive.google.com/drive/folders/1FtJcul31dMVZo-ksnzs0IhXmpU5sQEON
 
 El día 15 de Noviembre se cerró el issue, entregándose dentro del plazo establecido, aunque antes de fecha.
 
