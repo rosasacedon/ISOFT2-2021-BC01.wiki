@@ -10,13 +10,13 @@ Tras analizar el documento de campus virtual, sólo hemos encontrado un único r
 
 * _**realizar_estadísticas**_
 
+Todo queda reflejado en la siguiente carpeta de Google Drive: https://drive.google.com/drive/folders/1hriNNyeagqjLGjtS4mGzPVuZpsQ1rCBO
+
 **Diagrama de Casos de Uso:**
 
 No se especifica ningún actor para poder hacer las estadísticas, por lo que hemos asignado un _**ADMINISTRADOR**_ como otro empleado más de nuestra cadena de gestión de restaurantes. Este administrador tiene asignado el único caso de uso que existe en esta parte del proyecto:  _**<<realizar_estadísticas>>**_. 
 
 Todo queda reflejado en la siguiente carpeta de Google Drive: https://drive.google.com/drive/folders/1hriNNyeagqjLGjtS4mGzPVuZpsQ1rCBO
-
-
 
 ## Fase de Análisis
 
@@ -36,9 +36,7 @@ La realización fue la siguiente:
 
  * BBDD: realiza la función de la clase entidad.
 
-Podemos encontrar el diagrama a través del siguiente enlace:
-https://drive.google.com/file/d/1PuRlVq08RXgVt0vgb4PnDpKBk9fk0Keo/view?usp=sharing
-
+Podemos encontrar el diagrama a través del siguiente enlace: https://drive.google.com/drive/folders/14eoF1fI2KCbsa_Id9BxHf9SURTeEubVj
 
 ## Fase de Diseño
 
@@ -62,6 +60,6 @@ Hemos encontrado 1 base de datos en el paquete de persistencia que aparecen en e
 
 - AgenteBBDD.
 
-Todo queda reflejado en el siguiente enlace: https://drive.google.com/drive/u/0/folders/1a9xVZsL75ASTEQuya4xMUYGetb3WUw77
+Todo queda reflejado en el siguiente enlace: https://drive.google.com/drive/folders/1a9xVZsL75ASTEQuya4xMUYGetb3WUw77
 
 El día 7 de Diciembre se cerró el issue, entregándose dentro del plazo establecido, aunque antes de fecha.
