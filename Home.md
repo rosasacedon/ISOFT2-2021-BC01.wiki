@@ -1,10 +1,10 @@
 Nuestra empresa:
-> Sergio Cañadillas Pérez
-> Ana Díaz Muñoz
-> Marta Gallego Adán 
-> Víctor Martín Alonso
-> Guiomar Pareja de Diego
-> Rosa María Sacedón Ortega
+* Sergio Cañadillas Pérez
+* Ana Díaz Muñoz
+* Marta Gallego Adán 
+* Víctor Martín Alonso
+* Guiomar Pareja de Diego
+* Rosa María Sacedón Ortega
 
 A continuación, podemos encontrar un catálogo del desarrollo de nuestro pro.
 
@@ -22,6 +22,6 @@ A continuación, podemos encontrar un catálogo del desarrollo de nuestro pro.
      - Reuniones extraordinarias.
      - Planificación y calendario.
 
-* **Conclusiones **generales a la hora de realizar el proyecto.
+* **Conclusiones** generales a la hora de realizar el proyecto.
 
 * **Opinión personal** de cada uno de los miembros del equipo de trabajo.
