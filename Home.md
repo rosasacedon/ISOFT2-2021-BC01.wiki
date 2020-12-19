@@ -18,9 +18,9 @@ A continuación, podemos encontrar un catálogo del desarrollo de nuestro pro.
 
 **Actas**. Se han ido elaborando al finalizar de cada una de las reuniones que se han mantenido desde finales de septiembre hasta diciembre de 2020. 
 
-     - Reuniones ordinarias.
-     - Reuniones extraordinarias.
-     - Planificación y calendario.
+   * Reuniones ordinarias.
+   * Reuniones extraordinarias.
+   * Planificación y calendario.
 
 **Conclusiones** generales a la hora de realizar el proyecto.
 
