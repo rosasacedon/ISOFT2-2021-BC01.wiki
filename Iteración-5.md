@@ -1,12 +1,3 @@
-Iteracion 5
-
-El desarrollo de esta iteración se lleva a cabo gracias al trabajo de todos los empleados y empleadas. 
-El trabajo queda dividido de la siguiente manera:
-
-    Fase de requisitos -> Diagrama de Requisitos y de Casos de Uso -> Equipo de trabajo 3 [Rosa y Marta]
-    Fase de análisis -> Diagrama de Análisis -> Equipo de trabajo 2 [Ana y Guiomar]
-    Fase de diseño -> Diagrama de Clases de Diseño ->Equipo de trabajo 1 [Sergio y Víctor]
-
 Todos los diagramas quedan subidos a sus correspondientes carpetas de Google Drive antes del día 9 de Diciembre de 2020. 
 
 ## Fase de Requisitos
