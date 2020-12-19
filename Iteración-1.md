@@ -6,8 +6,7 @@ Estamos en la primera iteración que se desarrolló. Tras varias reuniones en la
 
 
 Empezamos a desarrollar la iteración el 2 de Noviembre, después de la tercera reunión y tras haber fijado una planificación. Para ello, leímos detalladamente las especificaciones del proyecto y, a su vez, realizamos un análisis textual del que fuimos extrayendo las palabras clave para poder encontrar tanto los actores como todas las acciones que se realizan. 
-Todos los diagramas de requisitos, casos de uso, análisis y diseño se han podido desarrollar y mostrar a nuestros compañeros en las fechas establecidas en las reuniones. Éstos se subieron a un archivo de Google Drive en el que todos los demás equipos de trabajo (exactamente el equipo 1 y el 2) podrían subir las versiones que fueran necesarias para poder realizar un buen trabajo. El enlace a la carpeta donde se encuentra está iteración es el siguiente: https://drive.google.com/drive/folders/1jaoXweEGtaZASkMAMtolTE1sAuriNibP  
-En la carpeta Drive vamos a encontrar dos subcarpetas <<versiones>> y <<diagramas definitivos>>. La carpeta <<versiones>> fue creada con el fin de ir subiendo todos los diferentes cambios que se iban a ir realizando hasta la fecha de entrega. Sin embargo, en la carpeta <<diagramas definitivos>>, como bien indica su nombre, hemos añadido el arhivo vpp del que hemos generado el código en java que se necesitaba en la iteración 4. 
+Todos los diagramas de requisitos, casos de uso, análisis y diseño se han podido desarrollar y mostrar a nuestros compañeros en las fechas establecidas en las reuniones. Éstos se subieron a un archivo de Google Drive en el que todos los demás equipos de trabajo (exactamente el equipo 1 y el 2) podrían subir las versiones que fueran necesarias para poder realizar un buen trabajo. El enlace a la carpeta donde se encuentra está iteración es el siguiente: https://drive.google.com/drive/folders/1jaoXweEGtaZASkMAMtolTE1sAuriNibP 
 
 A continuación, vamos a explicar detalladamente las diferentes fases con todo lo que se ha trabajado en ellas. 
 
@@ -82,8 +81,7 @@ Cuando subimos este diagrama, los miembros del equipo 1 solicitaron una reunión
 
 3. Finalmente, la base de datos la asignamos como un entity al que llegan todas las clases de control. 
 
-Todo queda reflejado en la siguiente carpeta de Google Drive. https://drive.google.com/drive/folders/1Q9n-sf1YoDREKbAg_A4S0UaVcPIpJbNQ 
-Esta sería la versión definitiva del diagrama de análisis. 
+Todo queda reflejado en la siguiente carpeta de Google Drive. https://drive.google.com/drive/folders/1Q9n-sf1YoDREKbAg_A4S0UaVcPIpJbNQ
 
 ## Diseño 
 
@@ -95,18 +93,13 @@ Empezamos a diseñar el diagrama el mismo día que el de análisis. Tras una pri
 
 Este diagrama contiene tres carpetas diferenciadas en _persistencia_, _presentación_ y _dominio_. En la carpeta _Presentación_ podemos encontrar la interfaz de usuario correspondiente al jefe de sala, **_IU_Jefe_de_Sala_**. En el _Dominio_ encontramos la clase mesa, que tiene una relación de asociacion con **_Cliente_** y **_Camarero_**, y, además vemos la clase **_Jefe_de_Sala_** en la que podemos ver como mantiene una relación con su correspondiente gestor: **_gestor_Jefe_de_Sala_**. Finalmente, en la carpeta _Persistencia_ podemos encontrar la base de datos en la que vamos a realizar todas las consultas que sean necesarias. 
 
-Todo queda reflejado en la siguiente carpeta de Google Drive: https://drive.google.com/drive/folders/1NIuLJekUaA79cEGdRUY3n834ypwL5NAg
+Todo queda reflejado en la siguiente carpeta de Google Drive: https://drive.google.com/drive/folders/1_1D2f1jcAjVNF8w4Zd_v-ER1UJQ2Jvzw
 
 ***
 Como la parte de generar el código JAVA corresponde al equipo 1 (Sergio y Víctor) han decidido modificar el diagrama de clases porque les generaba inconsistencias en Eclipse. Al cambiarlo, todo ha ido correctamente!
-Enlace: https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM
+Enlace: https://drive.google.com/drive/folders/1L0_JWZggM9StTvjXi7tdJxmVerY_Gwjy
 
 Cambios realizados: En presentaciñón se han puesto bien los métodos ya que los paréntesis estaban mal. Al poner de que tipos eran los atributos, no se había puesto el espacio entre los ":" y, en el tipo, ahora se han añadido esos espacios. Por último, las carpetas que no se generaban y se han tenido que cambiar a package, por lo que ahora si se generan los paquetes.
-
-## Archivo .vpp con todos los diagramas definitivos de la iteración
-
-Tras la reunión del pasado 10 de Noviembre, se mostraron los diagramas a todos los integrantes del proyecto para que nos dieran su versión final y realizar un único archivo .vpp y desde el que poder generar código desde Visual Paradigm. 
-Enlace a la carpeta Drive:  https://drive.google.com/drive/folders/1-mQbuHomLgr6ZR9TONOtAVWyM3IVPqcM  
 
 ## Implementación
 
