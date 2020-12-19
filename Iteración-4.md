@@ -96,10 +96,3 @@ Todo queda reflejado en el siguiente enlace: https://drive.google.com/drive/u/0/
 
 El día 15 de Noviembre se cerró el issue, entregándose dentro del plazo establecido, aunque antes de fecha.
 
-## Implementación
-
-Empleados: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso.**
-
-El grupo de trabajo 1 en la reunión extraordinaria del día 15/12 comunicaron las clases y métodos que tenían que implementar.
-Esta fase empezó el día 19/11 con la generación del código que genera el diagrama de clases de diseño del archivo .vpp y se subió al repositorio la primera versión del código generado por el módulo maven. Empezamos a comprobar qué teníamos y que nos faltaba para reutilizar clases ya existentes y el mismo día a lo largo del día subimos al repositorio la versión 1.0.0 del código. Después de un parón, seguimos trabajando con la versión 1.0.0 y subimos al repositorio la versión 1.0.1 del código. Seguimos trabajando con la versión 1.0.1 y subimos al repositorio la versión 1.0.2 del código. 
-Hicimos otro parón y por la tarde seguimos trabajando con la versión 1.0.2 y subimos al repositorio la versión 1.0.3 del código. Por la noche seguimos trabajando con la versión 1.0.3 y acabamos la implementación con la versión 1.0.4 y cerramos el issue.
