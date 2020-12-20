@@ -1,8 +1,8 @@
 Nuestra empresa:
 
-* Coordinador: Víctor Martín Alonso
-* Secretaria: Rosa María Sacedón Ortega
-* Trabajadore/as:
+* **Coordinador**: Víctor Martín Alonso
+* **Secretaria**: Rosa María Sacedón Ortega
+* **Trabajadore/as**:
 * Sergio Cañadillas Pérez
 * Ana Díaz Muñoz
 * Marta Gallego Adán 
