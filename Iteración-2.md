@@ -63,8 +63,6 @@ https://drive.google.com/drive/folders/1DLR_Tx43WDoQLgcQpzCy_Fe4nBOUjq-3
 
 ## Implementación
 
-## Implementación
-
 Empleados: **Rosa María Sacedón Ortega y** **Marta Gallego Adán.**
 
 El grupo de trabajo 3 nos reunimos con el equipo 1 para comunicarles los métodos que se iban a implementar y, de los cuales, ellos harían las correspondientes pruebas de testing.
