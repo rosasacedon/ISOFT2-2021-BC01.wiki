@@ -1,12 +1,12 @@
 Nuestra empresa:
+
+* Coordinador: Víctor Martín Alonso
+* Secretaria: Rosa María Sacedón Ortega
+* Trabajadore/as:
 * Sergio Cañadillas Pérez
 * Ana Díaz Muñoz
 * Marta Gallego Adán 
-* Víctor Martín Alonso
 * Guiomar Pareja de Diego
-* Rosa María Sacedón Ortega
-
-A continuación, podemos encontrar un catálogo del desarrollo de nuestro pro.
 
 **Iteraciones**. Aquí podemos encontrar toda la información relacionada con lo que se ha ido desarrollando e implementando en cada una de ellas. 
    * Iteración 0
