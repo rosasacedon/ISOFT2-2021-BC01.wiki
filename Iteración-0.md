@@ -1,6 +1,6 @@
 En esta iteración 0, diseñamos una planificación basándonos en los siguientes supuestos:
 
-1. Somos equipos multifuncionales y tenemos la misma disponibilidad.
+1. Somos un equipo formado por dos ingenieros de TI (Sergio y Víctor), una ingeniera de computadores (Rosa) y tres ingenieras de software (Marta, Ana y Guiomar) y todos tenemos la misma disponibilidad. Aunque cada uno de los integrantes pertenezca a una rama diferente de la profesión, todos sabemos hacer de todo y por eso somos un equipo multifuncional.
 
 2. Lo primero que hemos establecido es la separación de los seis miembros del equipo en tres subequipos de trabajo de 2 personas cada equipo:
 
