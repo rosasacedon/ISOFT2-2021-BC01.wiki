@@ -33,6 +33,9 @@ https://docs.google.com/document/d/1J5So1raG8Ha6kis-OaCCSugWu7xwjoKUYr-IYHx1k5s/
 ### NOVENA. 13 de Diciembre de 2020
 https://docs.google.com/document/d/1SStkMVU8G-RM7m50kNztD80roXJMQZXgan8IyumTBPU/edit
 
+### DÉCIMA. 20 de Diciembre de 2020
+https://docs.google.com/document/d/1D2trEL1ZKzuVHDTuP-EmCLvwxcCadBR1RHiAZ5m7dxs/edit
+
 # Reuniones Extraordinarias
  
 Todas las actas se encuentras clasificadas en una misma carpeta Drive -> https://drive.google.com/drive/folders/1i-yxUuEdmbRF320E5b5DZmiXK-rXiqGz
