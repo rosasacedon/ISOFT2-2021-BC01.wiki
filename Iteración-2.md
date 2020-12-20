@@ -77,6 +77,6 @@ Los métodos que hemos implementado son:
 
 Empleados: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso.**
 
-
+Se realizó después de la reunión del 13 de Diciembre, nos pusimos en contacto con el grupo 3 y nos explicaron el código y la implementación. Realizamos el testing de los métodos de la clase Gesto_Caramarero_Sala. Realizamos el método anotarComanda para el trabajo teórico 2. Acabamos el testing el día 17 de Diciembre, comunicándolo por el repositorio. En la reunión del día 20 de Diciembre mostramos al resto del grupo nuestro trabajo.
 
 
