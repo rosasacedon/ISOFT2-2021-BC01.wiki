@@ -128,7 +128,8 @@ Todos los datos se encuentran registrados en las tablas llamadas 'ingredientes' 
 
 * Trabajadoras: **Rosa María Sacedón Ortega y** **Marta Gallego Adán**
 
-El grupo de trabajo 3 en la reunión ordinaria del día 13/12 empezaron a testear la implementación para el trabajo teórico 2 y para el laboratorio.
+El grupo de trabajo 3 en la reunión ordinaria del día 13 de diciembre, empezaron a testear la implementación para el trabajo teórico 2 y para el laboratorio.
+A día 20 de diciembre, aún no tienen la parte del testing correspondiente. Nos genera un error en el pom.xml cuando metemos el jacoco y el surfire para poder ejecutarlo. Estamos tratando de subsanarlo, pero no sabemos si nos va a dar tiempo a terminar el testing y realizar el mantenimiento. 
 
 
 
