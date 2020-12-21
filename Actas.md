@@ -49,9 +49,6 @@ https://docs.google.com/document/d/1Xwz0Aofp7DW_3LNXl7qK38cFjBdA9PKZ/edit
 ### TERCERA. 15 de Diciembre de 2020
 https://docs.google.com/document/d/1K4HWNU651Az_4iJSREGfTa32HlQKTnjCfEpN8AYor54/edit
 
-### CUARTA. 20 de Diciembre de 2020
-https://docs.google.com/document/d/1SnnkEzZgqlVz8GSadRQbmGEjeoVEzP7WzOosU4X7_po/edit
-
 # Planificación y calendario 
 
 https://drive.google.com/drive/folders/1ME8kOtwPyuEkiQFCzVILLHzohJ9MlFjl
