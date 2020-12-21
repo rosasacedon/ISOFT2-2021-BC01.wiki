@@ -95,3 +95,10 @@ Empleados: **Sergio Cañadillas Pérez y** **Víctor Martín Alonso.**
 El grupo de trabajo 1 en la reunión extraordinaria del día 15/12 comunicaron las clases y métodos que tenían que implementar.
 Esta fase empezó el día 19/11 con la generación del código que genera el diagrama de clases de diseño del archivo .vpp y se subió al repositorio la primera versión del código generado por el módulo maven. Empezamos a comprobar qué teníamos y que nos faltaba para reutilizar clases ya existentes y el mismo día a lo largo del día subimos al repositorio la versión 1.0.0 del código. Después de un parón, seguimos trabajando con la versión 1.0.0 y subimos al repositorio la versión 1.0.1 del código. Seguimos trabajando con la versión 1.0.1 y subimos al repositorio la versión 1.0.2 del código. 
 Hicimos otro parón y por la tarde seguimos trabajando con la versión 1.0.2 y subimos al repositorio la versión 1.0.3 del código. Por la noche seguimos trabajando con la versión 1.0.3 y acabamos la implementación, cerrando el issue.
+
+
+## Testing
+
+* Trabajadores: **Ana Díaz Muñoz** y **Guiomar Pareja De Diego**.
+
+Comenzamos a realizar el testing el sábado 19, puesto que teníamos fecha de entrega ese mismo domingo. Por la mañana hicimos el pom y por la tarde me conecté (Ana) con Marta, ya que me pidió ayuda para hacer el testing de la iteración 1 y lo fuimos haciendo a la vez. Analizando el código de la iteración 4 me dí  cuenta de que había varias redundancias, como por ejemplo asignar una mesa a un camarero y a su vez asignar un camarero a una mesa. Aún así, realicé el testing de los setters y getters con JUnit, dejando lo demás puesto que no teníamos mucho tiempo. A la hora de ejecutar el Junit Test Case daba muchos fallos en el código de la implementación y al encontrarnos sin soluciones ni ayuda por parte del equipo que lo implementó decidimos dejarlo así.
