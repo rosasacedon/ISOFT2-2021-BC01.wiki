@@ -116,3 +116,8 @@ Entre el día 7/12 y 8/12 seguimos trabajando con la versión 1.0.3 y el día 8/
 ## Testing
 
 Empleados: **Ana Díaz Muñoz y** **Guiomar Pareja de Diego.**
+
+Comenzamos a realizar el testing de esta iteración el 12 de diciembre. Nos pusimos en contacto con el grupo que la implementó y nos estuvieron contando las funcionalidades del código. Hasta el día 15 no nos pusimos manos a la obra porque estuvimos analizando el código, aprendiendo a realizar el testing y dejando preparado el pom. Al analizar el código vimos la inexistencia de interfaces, y fue cuando hablamos con todos para comentarles que debía ser orientado a interfaces. El resto de equipos se empeñaron en decir que no, que era sin interfaces, por lo que así se quedó. El testing lo acabamos el día 17, dejándolo sin subir por si surgía alguna modificación. Lo subimos el día 18 al drive para poder entregar el trabajo teórico a tiempo, en la hora que acordamos todos los componentes.
+
+A continuación se encuentra el enlace de acceso al trabajo teórico sobre testing:
+https://drive.google.com/file/d/1sMeCGgsixKAjOgwu79VIkaxx_Zh4Wv48/view?usp=sharing
