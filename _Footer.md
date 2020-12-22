@@ -11,4 +11,4 @@ El grupo 3 realizó la corrección del style del Gestor_Camarero_Sala de la iter
 
 El grupo 1 y el grupo 3 realizaron el pull request del código a la rama "mantenimiento".
 
-El día 21/12 se cerraron todos los issues.
+El día 21/12 se conectaron Guiomar Pareja, Marta Gallego y Ana Díaz para finalizar de fusionar la iteración 3 con el resto de iteraciones, la cual no fusionaron debido a unos problemas que les surgieron el día anterior al resto de componentes. A demás, se cerraron todos los issues.
