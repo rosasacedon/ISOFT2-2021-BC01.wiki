@@ -12,4 +12,6 @@ Para mi este laboratorio me ha gustado, ya que me ha enseñado una metodología 
 
 ## Guiomar Pareja de Diego
 
+Mi opinión respecto al laboratorio de estas prácticas tiene sentimientos encontrados, ya que es una asignatura en la que me gustaría poder desenvolverme en un futuro. Me parecía que iba a ser mi primer contacto real con la intensificación que he elegido y de esta forma poder hacerme una idea, creo que estaba en lo cierto. Mi aprendizaje final en esta asignatura destaca en el aspecto de organización y planificación del trabajo, haciéndome sentir como podría ser trabajar en una empresa real, por lo que aunque ha habido numerosos problemas me quedo con todo los conocimientos que he aprendido y que espero poder usar en un futuro.
+
 ## Rosa María Sacedón Ortega
