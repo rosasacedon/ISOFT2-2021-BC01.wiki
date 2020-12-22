@@ -4,6 +4,8 @@ Para mi el laboratorio ha sido una actividad para entender el proyecto unificado
 
 ## Ana Díaz Muñoz
 
+Personalmente es una asignatura que me ha gustado mucho debido a la organización, ya que es muy práctica. Me ha gustado la sensación de trabajar imitando el desarrollo de un proyecto real dentro de una empresa, dentro de un margen de tiempo, viviendo bajo presión y trabajando en equipo. A pesar de las dificultades, creo que hemos sabido compaginarnos bien haciendo cada uno lo que mejor se nos daba, pero siendo multifuncionales, aprendiendo a adaptarnos a cualquier situación. Finalmente hemos expuesto todo nuestro trabajo dentro de plazo y estoy muy agradecida a los profesores de la asignatura y a mis compañeros. 
+
 ## Marta Gallego Adán 
 
 ## Víctor Martín Alonso
