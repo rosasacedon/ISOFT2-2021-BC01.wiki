@@ -1,7 +1,9 @@
 Nuestra empresa:
 
 **Coordinador**: Víctor Martín Alonso
+
 **Secretaria**: Rosa María Sacedón Ortega
+
 **Trabajadore/as**:
 * Sergio Cañadillas Pérez
 * Ana Díaz Muñoz
