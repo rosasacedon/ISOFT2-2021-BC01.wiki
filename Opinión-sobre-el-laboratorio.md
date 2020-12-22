@@ -8,6 +8,8 @@ Para mi el laboratorio ha sido una actividad para entender el proyecto unificado
 
 ## Víctor Martín Alonso
 
+Para mi este laboratorio me ha gustado, ya que me ha enseñado una metodología de desarrollo muy practica y que sirve para poder dearrollar de forma más eficiente el software, tambien he aprendido buenas practicas como los issues de git, la gestion de la wiki, introducir issues en el proyecto, poner los commits de forma que se sepa que se ha cambiado, a parte, que generar documentacion bien detallada es realmente importante para evitar el tener que preguntar al compañero y poder entender el software mejor. Decir que como coordinador, tambien aprendi practicas de buena organización del equipo, como generar actas, organizar mediante correo reuniones, realizar calendarios con la planificacion, realizar iteraciones, todo esto y lo anterior me ha gustado, ya que al hacer el laboratorio tenia la sensacion de estar aprendiendo facultades y practicas que me iban a venir muy bien para trabajar en ambitos laborales, por todo ello he salido con buen sabor de boca de esta practica y con conocimientos que podre aplicar a otros proyectos y me ayudaran a desarrollar mejor software.
+
 ## Guiomar Pareja de Diego
 
 ## Rosa María Sacedón Ortega
