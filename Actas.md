@@ -49,6 +49,9 @@ https://docs.google.com/document/d/1Xwz0Aofp7DW_3LNXl7qK38cFjBdA9PKZ/edit
 ### TERCERA. 15 de Diciembre de 2020
 https://docs.google.com/document/d/1K4HWNU651Az_4iJSREGfTa32HlQKTnjCfEpN8AYor54/edit
 
+### CUARTA. 22 de Diciembre de 2020
+https://docs.google.com/document/d/1A_L_uTAqYD3SPo4a9ovc4JLRd-7e7M3ynqObKH1wPcY/edit
+
 # Planificación y calendario 
 
 https://drive.google.com/drive/folders/1ME8kOtwPyuEkiQFCzVILLHzohJ9MlFjl
@@ -56,3 +59,9 @@ https://drive.google.com/drive/folders/1ME8kOtwPyuEkiQFCzVILLHzohJ9MlFjl
 # Mantenimiento
 
 https://docs.google.com/document/d/1Wg9ts8mSguWzSYia6XDmZCAwTq1X_5CikoGHXsXUcZU/edit
+
+# Agenda de Especificaciones
+
+Para finalizar el proyecto y debido al malentendido que tuvimos con respecto a cómo se pedían los diagramas generados en Visual Paradigm, se adjunta esta Agenda de Especificaciones en la que se ha tratado de plasmar cómo ha sido el desarrollo del proyecto. 
+
+https://docs.google.com/document/d/1_Lmz0r6PaHXa7Ol0JMJyNB7RS-F5QXsnIrWAFDFSJLY/edit
