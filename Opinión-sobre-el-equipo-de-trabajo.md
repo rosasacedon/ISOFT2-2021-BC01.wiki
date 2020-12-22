@@ -5,7 +5,7 @@ Como opinión personal creo que he sido una persona muy activa en el proyecto si
 ## Ana Díaz Muñoz
 
 ## Marta Gallego Adán 
-
+Bueno como opinión personal ,quiero decir que ha sido bastante estresante  porque creo que hay poco tiempo para hacer todo lo que se nos pide . Es cierto también que hemos tenido muchos problemas internos en el grupo y esto también ha sido una causa por la que hayamos perdido mas tiempo . Creo que este laboratorio si en el grupo no hubiera pasado nada , me hubiera gustado mucho mas que lo que pienso ahora . Yo no me voy a meter en los problemas internos que ha habido porque me considero neutral en ese sentido y al igual que he dicho muchas veces que no me gusta posicionarme en ningún  sentido porque tengo especial cariño a varias personas de este grupo . Con respecto a mi trabajo , creo que le he estado dedicando mucho tiempo a esta asignatura especialmente al final , en implementación , testing y mantenimiento . Y puede que le haya echado mas horas también porque por razones no me quedaba muy claro lo que había que hacer o como había que hacerlo , eso puede ser culpa mía .También quiero decir que no considero que haya dejado el proyecto abandonado ni nada por el estilo , he hecho todo lo que se me ha dicho . Quiero dar gracias a las personas que me han ayudado cuando no he podido ( ya que todos o casi todos saben mis problemas ) o no he sabido hacerlo . Y gracias a Ismael sobre todo por intentar ayudarnos en todo lo posible. 
 ## Víctor Martín Alonso
 
 ## Guiomar Pareja de Diego
