@@ -7,6 +7,8 @@ Para mi el laboratorio ha sido una actividad para entender el proyecto unificado
 Personalmente es una asignatura que me ha gustado mucho debido a la organización, ya que es muy práctica. Me ha gustado la sensación de trabajar imitando el desarrollo de un proyecto real dentro de una empresa, dentro de un margen de tiempo, viviendo bajo presión y trabajando en equipo. A pesar de las dificultades, creo que hemos sabido compaginarnos bien haciendo cada uno lo que mejor se nos daba, pero siendo multifuncionales, aprendiendo a adaptarnos a cualquier situación. Finalmente hemos expuesto todo nuestro trabajo dentro de plazo y estoy muy agradecida a los profesores de la asignatura y a mis compañeros. 
 
 ## Marta Gallego Adán 
+Bueno este laboratorio, me ha preparado para afrontar lo que será mi vida laboral cuando termine la carrera , además de que me esta preparando para la intensificación . Tengo que decir que es verdad que hay que estar muy constante con el proyecto , no es de estos laboratorios que si quieres dejarlos para el ultimo momento lo apruebas.
+Por otro lado he aprendido a utilizar la herramienta github y a entender mejor java(eclipse) en muchos aspectos , estas herramientas las necesitare seguramente de cara al futuro . 
 
 ## Víctor Martín Alonso
 
